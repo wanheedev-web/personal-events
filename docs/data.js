@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-11-28T14:35-07:00",
+ "generated_at": "2026-11-29T14:35-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "luma-ai",
@@ -2466,7 +2466,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Join Cognition and Keiki for a one-day agent-building competition. Use Devin to build your own custom agent on Keiki. Bring your ideas and turn them into a working demo. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 10:00 a.m. Welcome and kickoff 10:15–10:35 a.m. Keiki workshop (tentative) 10:35 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,000 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Participants receive Devin and Keiki credits at the door. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
+   "description": "Join Cognition and Keiki for a one-day agent-building competition. Use Devin to build your own custom agent on Keiki. Bring your ideas and turn them into a working demo. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 10:00 a.m. Welcome and kickoff 10:15–10:35 a.m. Keiki workshop (tentative) 10:35 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,000 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Vercel prize track The Vercel track winner receives both: US$50 per month for 12 months in Vercel AI Gateway credits US$200 per month for 6 months in Vercel platform credits Track details and judging criteria will be shared with participants. Credits for builders Participants receive Devin and Keiki credits at check-in. Vercel is providing US$50 in AI Gateway credits per builder and Vercel Pro trials for builders who aren’t already on Pro. We’ll share redemption instructions with participants once they’re available. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
    "url": "https://luma.com/vanspace-bkv7",
    "source": "luma-ai",
    "first_seen": "2026-11-12T07:49-07:00",
@@ -2488,6 +2488,21 @@ window.EVENTS_DATA = {
    "summary": "Persian Cron | کران فارسی Persian Tech Circle | حلقه‌ی تک فارسی Hi سلام 👋 Vancouver has a lot of Persian-speaking engineers, scientists, des…"
   },
   {
+   "id": "06ccd640914e",
+   "title": "West Vancouver Tech Community Coffee Meetup",
+   "start": "2026-12-05T10:00-07:00",
+   "end": "2026-12-05T12:00-07:00",
+   "venue": "Tesla West Vancouver - Park Royal, 860 Main St D3, West Vancouver, BC V7T 2Z3, Canada",
+   "city": "West Vancouver, British Columbia",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for the West Vancouver Tech Community Coffee Meetup monthly on Saturdays from 10:00 AM to 12:00 PM at Tesla West Vancouver - Park Royal! This is a fantastic opportunity for tech enthusiasts, entrepreneurs, and innovators to come together, share ideas, and build valuable connections in a relaxed and inviting environment. Why Attend? Network with like-minded professionals Discover new career opportunities Find potential co-founders or collaborators Learn about the latest trends in Vancouver's tech scene Enjoy delicious coffee and pastries in a vibrant setting There’s no agenda—just great conversations and even better connections. Whether you’re a seasoned tech professional or new to the industry, everyone is welcome! Be sure to register to secure your spot. We look forward to seeing you there! Check out our other upcoming events! Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents About Careerin Tech Society: Careerin Tech Society, a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talents. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you are interested in sponsoring, volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents Venue Partner - Tesla West Vancouver (Park Royal) Thanks to Tesla West Vancouver for supporting our events. Attendees can test drive and learn more about the latest Tesla models.",
+   "url": "https://luma.com/WestVanTechCoffee2026Dec5",
+   "source": "luma-tech",
+   "first_seen": "2026-11-04T15:26-07:00",
+   "summary": "Join us for the West Vancouver Tech Community Coffee Meetup monthly on Saturdays from 10:00 AM to 12:00 PM at Tesla West Vancouver - Park Ro…"
+  },
+  {
    "id": "a23fa35b6c69",
    "title": "Term 1 Showcase",
    "start": "2026-12-05T11:00-07:00",
@@ -2501,21 +2516,6 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-28T14:35-07:00",
    "summary": "Welcome to Term 1 Showcase! It's time to show off your projects as a team and share the progress you have made during Term 1 (2026/2027). Yo…"
-  },
-  {
-   "id": "06ccd640914e",
-   "title": "West Vancouver Tech Community Coffee Meetup",
-   "start": "2026-12-05T11:00-07:00",
-   "end": "2026-12-05T13:00-07:00",
-   "venue": "Tesla West Vancouver - Park Royal, 860 Main St D3, West Vancouver, BC V7T 2Z3, Canada",
-   "city": "West Vancouver, British Columbia",
-   "price_text": "Free",
-   "is_free": true,
-   "description": "Join us for the West Vancouver Tech Community Coffee Meetup monthly on Saturdays from 10:00 AM to 12:00 PM at Tesla West Vancouver - Park Royal! This is a fantastic opportunity for tech enthusiasts, entrepreneurs, and innovators to come together, share ideas, and build valuable connections in a relaxed and inviting environment. Why Attend? Network with like-minded professionals Discover new career opportunities Find potential co-founders or collaborators Learn about the latest trends in Vancouver's tech scene Enjoy delicious coffee and pastries in a vibrant setting There’s no agenda—just great conversations and even better connections. Whether you’re a seasoned tech professional or new to the industry, everyone is welcome! Be sure to register to secure your spot. We look forward to seeing you there! Check out our other upcoming events! Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents About Careerin Tech Society: Careerin Tech Society, a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talents. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you are interested in sponsoring, volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents Venue Partner - Tesla West Vancouver (Park Royal) Thanks to Tesla West Vancouver for supporting our events. Attendees can test drive and learn more about the latest Tesla models.",
-   "url": "https://luma.com/WestVanTechCoffee2026Dec5",
-   "source": "luma-tech",
-   "first_seen": "2026-11-04T15:26-07:00",
-   "summary": "Join us for the West Vancouver Tech Community Coffee Meetup monthly on Saturdays from 10:00 AM to 12:00 PM at Tesla West Vancouver - Park Ro…"
   },
   {
    "id": "e6de44036479",
@@ -2616,11 +2616,11 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM) for The Next Dimension of Glow—an exclusive fusion of K-Beauty and high-tech performance. What to expect: ⚡ Exclusive 10-min Tesla x Riman Test Drives ✨ K-Beauty Pop-Up (Experience the new Dermatology line!) 📸 Futuristic Photobooth 🥂 Mingling & Light Refreshments Dress Code: Black & Metallic 🖤🪩 Space is limited. RSVP and claim your test drive! Drive your future. Own your glow.",
+   "description": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM Vancouver) for The Next Dimension of Glow—an exclusive fusion of K-Beauty and high-tech performance. What to expect: ⚡ Exclusive 10-min Tesla x Riman Test Drives ✨ K-Beauty Pop-Up (Experience the new Dermatology line!) 📸 Futuristic Photobooth 🥂 Mingling & Light Refreshments Dress Code: Black & Metallic 🖤🪩 Space is limited. RSVP and claim your test drive! Drive your future. Own your glow.",
    "url": "https://luma.com/eha58cu0",
    "source": "luma-tech",
    "first_seen": "2026-11-25T15:57-07:00",
-   "summary": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM) for The Next Dimension of Glow—an exclusive fusion of K-Beauty and high-t…"
+   "summary": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM Vancouver) for The Next Dimension of Glow—an exclusive fusion of K-Beauty …"
   },
   {
    "id": "08cb734a9bda",
@@ -2651,36 +2651,6 @@ window.EVENTS_DATA = {
    "source": "eventbrite-tech",
    "first_seen": "2026-11-05T19:29-07:00",
    "summary": "SUM OF FIVE | Vancouver's Hottest Networking Event For Young Professionals"
-  },
-  {
-   "id": "e58d9fa41d58",
-   "title": "Enterprise Infrastructure CoP Session 2: Core Infrastructure Services: Windows Server, Linux, DNS & DHCP",
-   "start": "2026-12-09T15:00-07:00",
-   "end": "2026-12-09T18:00-07:00",
-   "venue": "VCC Vancouver Community College - Downtown Campus, 250 W Pender St, Vancouver, BC V6B 1S9, Canada",
-   "city": "Vancouver, BC",
-   "price_text": "Free",
-   "is_free": true,
-   "description": "",
-   "url": "https://luma.com/79kaayj4",
-   "source": "luma-tech",
-   "first_seen": "2026-11-04T15:26-07:00",
-   "summary": ""
-  },
-  {
-   "id": "72a861391b99",
-   "title": "Founders Dinner: Vancouver Edition",
-   "start": "2026-12-09T18:00-07:00",
-   "end": "2026-12-09T21:00-07:00",
-   "venue": "Vancouver, BC",
-   "city": "Vancouver, BC",
-   "price_text": "$262.5 cad",
-   "is_free": false,
-   "description": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This evening is designed to bring together a curated group of founders to share real stories, connect meaningfully, and discuss what’s happening in our businesses and industries right now. We'll kick things off with a seated dinner and flow into an open discussion around growth, challenges, and opportunity. Who It's For ✅ Company founders, exited founders, VCs and similar ✅ Actively building or scaling something ambitious ✅ Attending Web Summit or based in the local startup ecosystem ✅ Down to skip the small talk and have real conversations We're curating a diverse room across industries, stages, and experiences — apply and tell us why you should be in the room. -- Connect with your hosts: Graeme Barlow CEO @ Iversoft | Multi-exit, 8-figure founder | Founder of FounderLink & on a mission to help 1,000 founders pass their first $1 million in revenue...and scale 🚀 https://www.linkedin.com/in/graemebarlow Shawna Tregunna CEO @ Acclivity Agency | Co-Founder @ FounderLink | 2x Exits | 40U40 | Supporting Growth Stage B2B Technical & Industrial Companies | Gives a Damn https://www.linkedin.com/in/shawnaactually",
-   "url": "https://luma.com/3039ko17",
-   "source": "luma-tech",
-   "first_seen": "2026-11-04T15:26-07:00",
-   "summary": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This…"
   },
   {
    "id": "e1f7643864ac",
@@ -2726,6 +2696,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "Hello Everyone, VanRuby will once again join multiple tech groups in the annual year-end celebration. Ruby, JS, Cloud, Product, Leadership, …"
+  },
+  {
+   "id": "72a861391b99",
+   "title": "Founders Dinner: Vancouver Edition",
+   "start": "2026-12-09T18:00-07:00",
+   "end": "2026-12-09T21:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$262.5 cad",
+   "is_free": false,
+   "description": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This evening is designed to bring together a curated group of founders to share real stories, connect meaningfully, and discuss what’s happening in our businesses and industries right now. We'll kick things off with a seated dinner and flow into an open discussion around growth, challenges, and opportunity. Who It's For ✅ Company founders, exited founders, VCs and similar ✅ Actively building or scaling something ambitious ✅ Attending Web Summit or based in the local startup ecosystem ✅ Down to skip the small talk and have real conversations We're curating a diverse room across industries, stages, and experiences — apply and tell us why you should be in the room. -- Connect with your hosts: Graeme Barlow CEO @ Iversoft | Multi-exit, 8-figure founder | Founder of FounderLink & on a mission to help 1,000 founders pass their first $1 million in revenue...and scale 🚀 https://www.linkedin.com/in/graemebarlow Shawna Tregunna CEO @ Acclivity Agency | Co-Founder @ FounderLink | 2x Exits | 40U40 | Supporting Growth Stage B2B Technical & Industrial Companies | Gives a Damn https://www.linkedin.com/in/shawnaactually",
+   "url": "https://luma.com/3039ko17",
+   "source": "luma-tech",
+   "first_seen": "2026-11-04T15:26-07:00",
+   "summary": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This…"
   },
   {
    "id": "db9c06c7366e",
@@ -2878,6 +2863,21 @@ window.EVENTS_DATA = {
    "summary": "Bring your ugly sweaters and be prepared to ingest an ungodly amount of hot cocoa. Global Relay is hosting us! The primary goal of Zig Day i…"
   },
   {
+   "id": "8394345e4c6e",
+   "title": "Health x Product #1: Can AI Give Medical Advice?",
+   "start": "2026-12-12T11:00-07:00",
+   "end": "2026-12-12T12:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Can technology help fix healthcare? Health x Product is a small monthly reading club in Vancouver for people curious about healthcare, product, and technology. Each month we read one piece, talk about what’s broken, and brainstorm what we’d build or change. This month: Can AI chatbots actually help people with medical questions? Oxford researchers tested AI chatbots with real people. The AI knew the right medical answers, but people using it did no better than people using Google. We’ll talk about why, and how we’d design it better. 📖 Before you come (pick one) • Quick read (5 min): Oxford’s news summary ox.ac.uk/news/2026-02-10-new-study-warns-risks-ai-chatbots-giving-medical-advice • Deep dive (optional): the full paper arxiv.org/abs/2504.18919 ☕ What we’ll do (60 min) • Introductions • Quick summary of the reading • Group discussion • Everyone shares one idea they’d build or change 👋 Who should come Anyone curious about healthcare, product, or technology: nurses, analysts, students, aspiring PMs, designers, or anyone who’s struggled with the healthcare system. 📍 Good to know • Café meetup, buy your own drink • Small group (max 5) to keep the conversation good",
+   "url": "https://luma.com/cxr55wu2",
+   "source": "luma-ai",
+   "first_seen": "2026-11-29T14:35-07:00",
+   "summary": "Can technology help fix healthcare? Health x Product is a small monthly reading club in Vancouver for people curious about healthcare, produ…"
+  },
+  {
    "id": "c51643871797",
    "title": "White-Hat Security Community - Monthly Coffee Chat (#22) - Topic TBD",
    "start": "2026-12-12T12:00-07:00",
@@ -2961,7 +2961,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "$40 cad",
    "is_free": false,
-   "description": "Vancouver AI welcomes the full spectrum... builders, artists, researchers, students, public servants, founders, the AI-curious, and the beautifully confused. This is a monthly room to swap notes, demo work, and argue productively about the future. THE FLOW Doors at 6:00. Program starts at 7:00. Everybody out by 10:00. Come late. Leave early. Nobody keeps score. Keep connected: Membership · Upcoming events · Community news See you in the room. 🖤❤️✊ Kris Krüg & the Vancouver AI Community THE SPONSORS Big thanks to the folks helping keep the lights on, the doors open, and the community infrastructure real: Rival Technologies: Vancouver-grown leaders in conversational research + insight communities (aka: turning “surveys” into actual conversations). Market research platform that gave us $10K+ in hackathon prizes and actual BC survey data to train our models on real problems. Segev LLP: Lawyers who can actually talk about tech without reading from Wikipedia, active in our community since early days. They're a full-solutions business and tech law firm with out-of-the-box thinking and high-quality legal work, recognized by Chambers as a leading firm in Canada for gaming sector emerging tech (blockchain, esports, IP). Intellomx: Simon Haworth’s crew Intellomx is an AI-powered drug discovery platform that analyzes transcriptomic, genomic, and proteomic data to save up to 90% of pre-clinical development costs (recently joined J&J Innovation JLABS). Huge thanks for backing the ecosystem from the deep science end. Internet Archive Canada: Andrea Mills and the team at The Permanent are preserving 30+ years of the open internet while everyone else is locking knowledge behind paywalls. They provide universal access to all knowledge—web archives, digitized books, TV news, audio collections—and they're co-creating the Archive Builders Micro-Fellowship with us to train the next generation of builders on how to actually use these massive datasets for good. TheUpgrade.ai: AI training company walking the walk on democratizing AI skills: Fortune 500 workshops, creative pro certifications, and corporate training that doesn't treat people like idiots. They help organizations and individuals harness AI to amplify creativity and accelerate learning through practical, hands-on training Community Partners Metacreation Lab for Creative AI: Professor Philippe Pasquier and his lab are leading research in AI-driven creative systems, generative art, and computational creativity at School of Interactive Arts & Technology at Simon Fraser University. Creative Mornings Vancouver: 14 years building Vancouver's creative community since before \"community building\" was a LinkedIn buzzword, and they let us cross-pollinate networks because they get that rising tides lift all boats. HR MacMillan Space Centre: Our venue partner who hosts us every month and doesn't kick us out when conversations run past 10 PM. They're Vancouver's gateway to innovation and space education, making science accessible to everyone from kids to cosmos-obsessed adults. Ethos Lab: Vancouver's Black + Indigenous youth-led studio on Main St where teens ship real products. Running AI Studios + Friday Night AI Experimentation Labs (Jan–Jun 2026) for BIPOC youth (14–24), plus the Blackathon in February honouring Hogan’s Alley. About Vancouver AI Vancouver AI is a neural network of curious humans mapping the terrain between technology and consciousness. We bridge art galleries and research labs, corporate towers and garage workshops because the future doesn’t get built in one kind of room. We run monthly gatherings where builders, researchers, artists, educators, founders, and students trade demos, tools, ethics, and hard questions. No gatekeeping. No outside agenda. Just a self-organizing community that gives a damn about where this revolution goes and who gets to steer. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events Nov 11, 2026 18:00 (America/Vancouver): FV + AI November: Fraser Valley AI Community Meetup Nov 12, 2026 18:30 (America/Vancouver): AI Film Club with Kevin Friel | Nov 12 Nov 19, 2026 18:30 (America/Vancouver): ED + AI #15: What It Gave Back, What It Took See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "description": "Vancouver AI welcomes the full spectrum... builders, artists, researchers, students, public servants, founders, the AI-curious, and the beautifully confused. This is a monthly room to swap notes, demo work, and argue productively about the future. Over the Hill Kris turns 50 this month, and we're celebrating the only way we know how: with this community, a pile of pierogies, and a little Solstice Festivus energy for the darkest week of the year. We're handing out the Squatchies again too. Year two of the BC + AI Ecosystem Awards, for the people who hold this community together. And there's a secret guest star. We're not saying who. You'll want to be there. THE FLOW 6:00 PM, doors: pierogies, name tags, and finding your people. 7:00 PM, program: community announcements, the secret guest star, the Squatchies, and a little Solstice Festivus. Later: cake and toasts for Kris's 50th. Pierogies, round two. 10:00 PM: everybody out. Come late. Leave early. Nobody keeps score. Getting there: the #2 and #32 buses stop a 5-minute walk away, and the False Creek Ferry drops off at Vanier Park. Pay parking is in Lot 60 (EasyPark, by app or kiosk). Photos and video: the night is photographed and recorded for the community archive. If you'd rather stay out of frame, tell a volunteer at the door. Keep connected: Membership · Upcoming events · Community news See you in the room. 🖤❤️✊ Kris Krüg & the Vancouver AI Community The Sponsors Big thanks to the folks helping keep the lights on, the doors open, and the community infrastructure real: Intellomx: Simon Haworth's crew is building an AI-powered drug discovery platform across transcriptomic, genomic, and proteomic data. Deep science, local roots, real support for the ecosystem. Internet Archive Canada: Andrea Mills and the crew at The Permanent are preserving decades of the open internet while more knowledge disappears behind paywalls. They are also co-creating the Archive Builders Micro-Fellowship with us. Community Partners Metacreation Lab for Creative AI: Professor Philippe Pasquier and his lab are leading research in AI-driven creative systems, generative art, and computational creativity at School of Interactive Arts & Technology at Simon Fraser University. Creative Mornings Vancouver: 14 years building Vancouver's creative community since before \"community building\" was a LinkedIn buzzword, and they let us cross-pollinate networks because they get that rising tides lift all boats. HR MacMillan Space Centre: Our venue partner who hosts us every month and doesn't kick us out when conversations run past 10 PM. They're Vancouver's gateway to innovation and space education, making science accessible to everyone from kids to cosmos-obsessed adults. Ethos Lab: Vancouver's Black + Indigenous youth-led studio on Main St where teens ship real products. Running AI Studios + Friday Night AI Experimentation Labs (Jan–Jun 2026) for BIPOC youth (14–24), plus the Blackathon in February honouring Hogan’s Alley. About Vancouver AI Vancouver AI is a neural network of curious humans mapping the terrain between technology and consciousness. We bridge art galleries and research labs, corporate towers and garage workshops because the future doesn’t get built in one kind of room. We run monthly gatherings where builders, researchers, artists, educators, founders, and students trade demos, tools, ethics, and hard questions. No gatekeeping. No outside agenda. Just a self-organizing community that gives a damn about where this revolution goes and who gets to steer. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
    "url": "https://luma.com/dec-vanai",
    "source": "luma-ai",
    "first_seen": "2026-11-27T15:31-07:00",
@@ -3206,6 +3206,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "Indigenous Tech Circle — Strengthening Pathways, Shaping Futures We're the nation's largest Indigenous-led tech community. Professionals, fo…"
+  },
+  {
+   "id": "e58d9fa41d58",
+   "title": "Microsoft Ignite //localhost:Vancouver",
+   "start": "2027-01-28T17:00-07:00",
+   "end": "2027-01-28T20:00-07:00",
+   "venue": "VCC Vancouver Community College - Downtown Campus, 250 W Pender St, Vancouver, BC V6B 1S9, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "",
+   "url": "https://luma.com/79kaayj4",
+   "source": "luma-tech",
+   "first_seen": "2026-11-04T15:26-07:00",
+   "summary": ""
   },
   {
    "id": "5aeab13bf652",
