@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-11-29T14:35-07:00",
+ "generated_at": "2026-11-30T21:29-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "productbc",
@@ -2226,11 +2226,26 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "We challenged 100 AI builders to prove demand for their idea. Join us for a FREE Demo Night to see our top 10 pitches live. It all started with a simple question 6 weeks ago: Do people actually want what you built with AI? And we promised whoever gets the most traction up to $600. But we didn't just dangle cash and glory in front of them. We built 6 weeks of support and structure: 15 mentors had their back. 10 group calls kept them moving. 4 in-person nights kept them in it. 3 progress reports kept them honest. All meant as a BRIDGE between ... The hackathons and VC programs, Or the side projects and 9-5s. And, leading up to next Tuesday: DEMO NIGHT Where our top 10 pitch their products live, The room picks who wins our prizes, And we prove this city can ship. Kicked off by THREE keynote speakers (TBA): Venture Capital 101 AI Builder Mindset Bootstrapping Success Curious about building with AI yourself? Grab your FREE seat above. No laptop required. Just come hang and make new friends. —— Logistics: Tue Dec 1st, 5:00–8:00pm at Northeastern University (Vancouver DT) How to find us: Come in through the main entrance at 410 W Georgia St. Someone will greet you in the lobby and take you up the elevator to #1400. —— From the team that brought 40+ AI events to Vancouver and introduced 3,000+ people to AI. Hosted by Nik, Julie, Dash, Elijah, Kirat, Sara, Eden, Yun, Rowan, Sopia, and Rohan. —— Event Venue Sponsor About Northeastern University Founded in 1898, Northeastern is a global research university and the recognized leader in experiential lifelong learning. Located in the heart of downtown, the Vancouver campus offers a wide range of master’s-level tech degrees, including pathway programs that allow students with non-STEM backgrounds to pursue a graduate degree in tech.",
+   "description": "We challenged 100 AI builders to prove demand for their idea. Join us for a FREE Demo Night to see our top EIGHT pitches live. —— Demo Night in a glimpse: 5:00pm · Open mingling 5:20pm · Kick-off 5:30pm · Keynotes 1-4 6:10pm · Pitches 1–2 6:28pm · Intermission 6:43pm · Pitches 3–8 7:35pm · Closing + Prizes —— It all started with a simple question 6 weeks ago: Do people actually want what you built with AI? And we promised whoever gets the most traction up to $600. But we didn't just dangle cash and glory in front of them. We built 6 weeks of support and structure: 15 mentors had their back. 10 group calls kept them moving. 4 in-person nights kept them in it. 3 progress reports kept them honest. All meant as a BRIDGE between ... The hackathons and VC programs, Or the side projects and 9-5s. And, leading up to next Tuesday: DEMO NIGHT Where our top EIGHT pitch their products live, The room picks who wins our prizes, And we prove this city can ship. Kicked off by FOUR keynote speakers: #1 Brett Gilmour | Kill ideas fast - What if not building them is your best move? #2 Kevin Vo | Big Tech to AI Founder - Lessons I Learned the Hard Way #3 Jyoti Sharma | AI boundaries - Are you driving, or just nodding along? #4 Nick Steeves | $1M ARR on vibes - How long will AI code hold up at scale? And followed by our top EIGHT AI builders: #1 Dylan Morgan | Council Watch - \"Every Council meeting, made clear\" #2 Darshana Venugopal | Pronaci - \"Preparing merchants for agentic commerce\" #3 Nicholas Wong | River Atlas - \"AllTrails for fishing\" #4 Xavier Toledo | DPS8020 - \"AI-native, live warehouse directory\" #5 Nick Sevostiyanov | Peltify - \"ChatGPT for music and media\" #6 Yousef Hosny | Doctor Recruitment - \"Connecting clinics with family doctors\" #7 Kewn John | Stealth - \"Acne & skin care tracker\" #8 Enrique Mata | TenantTrust - \"Helping tenants find new homes\" Curious about building with AI yourself? Grab your FREE seat above. No laptop required. Just come hang and make new friends. —— Logistics: Tue Dec 1st, 5:00–8:00pm at Northeastern University (Vancouver DT) How to find us: Come in through the main entrance at 410 W Georgia St. Someone will greet you in the lobby and take you up the elevator to #1400. —— From the team that brought 40+ AI events to Vancouver and introduced 3,000+ people to AI. Hosted by Nik, Julie, Dash, Elijah, Kirat, Sara, Eden, Yun, Rowan, Sopia, and Rohan. —— Event Venue Sponsor About Northeastern University Founded in 1898, Northeastern is a global research university and the recognized leader in experiential lifelong learning. Located in the heart of downtown, the Vancouver campus offers a wide range of master’s-level tech degrees, including pathway programs that allow students with non-STEM backgrounds to pursue a graduate degree in tech.",
    "url": "https://luma.com/nxpnsmn5",
    "source": "luma-ai",
    "first_seen": "2026-11-04T15:26-07:00",
-   "summary": "We challenged 100 AI builders to prove demand for their idea. Join us for a FREE Demo Night to see our top 10 pitches live. It all started w…"
+   "summary": "We challenged 100 AI builders to prove demand for their idea. Join us for a FREE Demo Night to see our top EIGHT pitches live. —— Demo Night…"
+  },
+  {
+   "id": "1666bb2812e5",
+   "title": "Atelier · Weeknights #123",
+   "start": "2026-12-01T18:00-07:00",
+   "end": "2026-12-01T21:30-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$9 cad",
+   "is_free": false,
+   "description": "Join us after work to focus on your passion projects during the week! NOTE: PLEASE DO NOT SHOW UP IF YOU HAVENT SIGNED UP. There are space and snack limitations :< we would love to have you at the next one! Submit your cover photo design here Calling all self-described (and aspiring ◡̈) artists, engineers, creators, writers, designers, programmers, founders, researchers, & makers of all kinds: don't let your background define you. Explore and work on a new interest that you're curious about! [not what your employers, instructors, or parents are requiring you to do] Here's what's on the agenda: 6:00 PM beginning ritual — what you're working on & what inspires you 6:30 PM work blocks — 50 min deep work/10 min break/50 min deep work 8:20 PM demos & food — what we made & what we learned Snacks provided. We highly encourage you to bring your own to share! Doors open at 5:45. HARD START AT 6:10PM. If you arrive late, please find a spot to work quietly until the break <3 What is Atelier? Atelier is a place where you have the freedom to explore your curiosity. We gather weekly to create things: software apps, blogs, paintings, videos, music, games, graphics, and so on. at·el·ier a workshop or studio, especially one used by an artist or designer. No school work or job work allowed. Please read and adhere to our code of conduct. \"I don't think I'm creative enough to join.\" Your starting point doesn't matter. The only pre-requisite is the curiosity to show up with an open mind. To become creative, you need to create. This is the place to start; to be inspired and to regain our childlike pursuit for making things & sharing them. -- We are inspired by our friends at Socratica, an organization founded at the University of Waterloo that has expanded to cities across the world ⁂",
+   "url": "https://luma.com/qcjjxm6o",
+   "source": "luma-tech",
+   "first_seen": "2026-11-30T21:29-07:00",
+   "summary": "Join us after work to focus on your passion projects during the week! NOTE: PLEASE DO NOT SHOW UP IF YOU HAVENT SIGNED UP. There are space a…"
   },
   {
    "id": "7701239b385b",
@@ -2306,6 +2321,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-25T15:57-07:00",
    "summary": "Location: 1025 Dunsmuir - FUNK Coffee Bar @ Bentall Centre Join the Vancouver Tech Journal team and our partners at CBRE's The High Technolo…"
+  },
+  {
+   "id": "f1e3681bcbca",
+   "title": "LLM Paper Reading Group",
+   "start": "2026-12-02T18:00-07:00",
+   "end": "2026-12-02T19:30-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "We’re a community dedicated to understanding the foundations of large language models through thoughtful, rigorous discussion. Each week, we gather in downtown Vancouver to engage with influential papers, exchange ideas, and learn together in a welcoming, intellectually curious environment. Please read the paper beforehand (It's okay not to understand everything), meeting is primarily for discussion. 📖 This Week’s Paper DPO, post training. RLHF Book: Reinforcement Learning from Human Feedback and LLM Post-Training https://share.google/B9gj3hy6Q5hs4E976 🕒 Schedule 6:00 PM — Arrival, introductions, and announcements 6:30–7:30 PM — Paper presentation and discussion 7:30 PM onward — continued conversation Past Readings: https://github.com/meghakalia/LLM_paper_reading_group Discord : https://discord.gg/6kaDdZeUm (By friends at a larger machine learning reading group)",
+   "url": "https://luma.com/rix4zxme",
+   "source": "luma-ai",
+   "first_seen": "2026-11-30T21:29-07:00",
+   "summary": "We’re a community dedicated to understanding the foundations of large language models through thoughtful, rigorous discussion. Each week, we…"
   },
   {
    "id": "f71e5e018b7d",
@@ -2446,7 +2476,7 @@ window.EVENTS_DATA = {
    "id": "da10f72065c5",
    "title": "Northstar Hackathon",
    "start": "2026-12-05T09:00-07:00",
-   "end": "2026-12-05T20:00-07:00",
+   "end": "2026-12-05T16:00-07:00",
    "venue": "Vancouver, BC",
    "city": "Vancouver, BC",
    "price_text": "Free",
@@ -2466,11 +2496,11 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Join Cognition and Keiki for a one-day agent-building competition. Use Devin to build your own custom agent on Keiki. Bring your ideas and turn them into a working demo. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 10:00 a.m. Welcome and kickoff 10:15–10:35 a.m. Keiki workshop (tentative) 10:35 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,000 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Vercel prize track The Vercel track winner receives both: US$50 per month for 12 months in Vercel AI Gateway credits US$200 per month for 6 months in Vercel platform credits Track details and judging criteria will be shared with participants. Credits for builders Participants receive Devin and Keiki credits at check-in. Vercel is providing US$50 in AI Gateway credits per builder and Vercel Pro trials for builders who aren’t already on Pro. We’ll share redemption instructions with participants once they’re available. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
+   "description": "Build an AI agent and demo it in a day. Join us in Vancouver on Dec 5 for the Agent Building Competition with Cognition, Keiki and Vercel. For the new Eve prize track, build with Keiki on top of Eve. Eve runs your agent, and Keiki gives it an iMessage inbox so people can text it. Vercel also has a separate prize track and is providing AI Gateway credits for builders. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 10:00 a.m. Welcome and kickoff 10:15–10:35 a.m. Keiki workshop (tentative) 10:35 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,000 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Vercel prize track The Vercel prize track offers AI Gateway credits. We’ll share the prize amount and judging criteria with participants once confirmed. In the separate Eve prize track, you can build with Keiki on top of Eve and demo your agent over iMessage. We’ll share track details with participants. Credits for builders Participants receive Devin and Keiki credits at check-in. Vercel is providing US$50 in AI Gateway credits per builder and Vercel Pro trials for builders who aren’t already on Pro. We’ll share redemption instructions with participants once they’re available. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
    "url": "https://luma.com/vanspace-bkv7",
    "source": "luma-ai",
    "first_seen": "2026-11-12T07:49-07:00",
-   "summary": "Join Cognition and Keiki for a one-day agent-building competition. Use Devin to build your own custom agent on Keiki. Bring your ideas and t…"
+   "summary": "Build an AI agent and demo it in a day. Join us in Vancouver on Dec 5 for the Agent Building Competition with Cognition, Keiki and Vercel. F…"
   },
   {
    "id": "989b90cbe5d2",
@@ -2516,6 +2546,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-28T14:35-07:00",
    "summary": "Welcome to Term 1 Showcase! It's time to show off your projects as a team and share the progress you have made during Term 1 (2026/2027). Yo…"
+  },
+  {
+   "id": "9f69ce47df33",
+   "title": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀",
+   "start": "2026-12-05T13:00-07:00",
+   "end": "2026-12-05T17:00-07:00",
+   "venue": "Tesla Vancouver-Raymur - Gallery, 908 Raymur Ave, Vancouver, BC V6A 0K3, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us SATURDAY Dec 5 (12PM-4PM Vancouver) for The Next Dimension of Glow—an exclusive fusion of K-Beauty and high-tech performance. What to expect: ⚡ Exclusive 10-min Tesla x Riman Test Drives ✨ K-Beauty Pop-Up (Experience the new Dermatology line!) 📸 Futuristic Photobooth 🥂 Mingling & Light Refreshments Dress Code: Black & Metallic 🖤🪩 Space is limited. RSVP and claim your test drive! Drive your future. Own your glow.",
+   "url": "https://luma.com/eha58cu0",
+   "source": "luma-tech",
+   "first_seen": "2026-11-25T15:57-07:00",
+   "summary": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us SATURDAY Dec 5 (12PM-4PM Vancouver) for The Next Dimension of Glow—an exclusive fusion o…"
   },
   {
    "id": "e6de44036479",
@@ -2586,7 +2631,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, British Columbia",
    "price_text": "$25 cad",
    "is_free": false,
-   "description": "VTJ Insiders get 50% off events. Check your Thursday Insiders newsletter for the signup code. #VTJTalks: Grading Vancouver’s Innovation Economy in 2026 It’s report card time for Vancouver tech. 2026 has been a big year for the city’s innovation economy. There have been major funding rounds and exits, the second edition of Web Summit Vancouver, new momentum in AI, defence tech, quantum and life sciences, and fresh government investment in the sector. But the year has also brought real challenges, from access to growth capital and the cost of living to talent retention and competition from other global tech hubs. So how did Vancouver actually do? Join Vancouver Tech Journal for an honest, data-informed conversation with founders, investors and ecosystem leaders as they grade Vancouver’s performance across key areas. These include funding and capital, talent, scaling companies, policy and government support, and global competitiveness. Where did the city earn top marks, where does it need to improve, and what will it take to move from “promising” to “world-class” in 2027? Expect candid takes, a few debates, and a clear look at what’s working, what isn’t, and what comes next. This event is for founders, investors, policymakers, tech professionals, and anyone invested in the future of Vancouver’s tech ecosystem. SPEAKERS Sanket Mittal, Founder, Althra Robert Lewis, Founder, Techcouver.com William Johnson, Founder, Vancouver Tech Journal Thank you to our core partners! Fasken Segev LLP CBRE The High Tech Facilities Group SaaS Wealth Insurance Starboard Recruitment Scale Up Float A huge thank you to all of our sponsors — who continuously support our events. Your contributions are pivotal in helping us drive impact in Vancouver’s tech ecosystem and bring together the community. Interested in partnering with us? Contact us: shinjini@vantechjournal.com",
+   "description": "VTJ Insiders get 50% off events. Check your Thursday Insiders newsletter for the signup code. #VTJTalks: Grading Vancouver’s Innovation Economy in 2026 It’s report card time for Vancouver tech. 2026 has been a big year for the city’s innovation economy. There have been major funding rounds and exits, the second edition of Web Summit Vancouver, new momentum in AI, defence tech, quantum and life sciences, and fresh government investment in the sector. But the year has also brought real challenges, from access to growth capital and the cost of living to talent retention and competition from other global tech hubs. So how did Vancouver actually do? Join Vancouver Tech Journal for an honest, data-informed conversation with founders, investors and ecosystem leaders as they grade Vancouver’s performance across key areas. These include funding and capital, talent, scaling companies, policy and government support, and global competitiveness. Where did the city earn top marks, where does it need to improve, and what will it take to move from “promising” to “world-class” in 2027? Expect candid takes, a few debates, and a clear look at what’s working, what isn’t, and what comes next. This event is for founders, investors, policymakers, tech professionals, and anyone invested in the future of Vancouver’s tech ecosystem. SPEAKERS Sanket Mittal, Founder, Althra Robert Lewis, Founder, Techcouver.com William Johnson, Founder, Vancouver Tech Journal Thank you to our core partners! Fasken Segev LLP CBRE The High Tech Facilities Group SaaS Wealth Insurance Starboard Recruitment Scale Up Float Xero Techcouver.com A huge thank you to all of our sponsors — who continuously support our events. Your contributions are pivotal in helping us drive impact in Vancouver’s tech ecosystem and bring together the community. Interested in partnering with us? Contact us: shinjini@vantechjournal.com",
    "url": "https://luma.com/7wiz6rcz",
    "source": "luma-tech",
    "first_seen": "2026-11-17T15:03-07:00",
@@ -2606,21 +2651,6 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "Women in Tech Canada & AWS User Group Presents: Building Your Own Business in Tech Ever dreamed of building your own business in tech? Join …"
-  },
-  {
-   "id": "9f69ce47df33",
-   "title": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀",
-   "start": "2026-12-08T18:00-07:00",
-   "end": "2026-12-08T21:00-07:00",
-   "venue": "Tesla Vancouver-Raymur - Gallery, 908 Raymur Ave, Vancouver, BC V6A 0K3, Canada",
-   "city": "Vancouver, BC",
-   "price_text": "Free",
-   "is_free": true,
-   "description": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM Vancouver) for The Next Dimension of Glow—an exclusive fusion of K-Beauty and high-tech performance. What to expect: ⚡ Exclusive 10-min Tesla x Riman Test Drives ✨ K-Beauty Pop-Up (Experience the new Dermatology line!) 📸 Futuristic Photobooth 🥂 Mingling & Light Refreshments Dress Code: Black & Metallic 🖤🪩 Space is limited. RSVP and claim your test drive! Drive your future. Own your glow.",
-   "url": "https://luma.com/eha58cu0",
-   "source": "luma-tech",
-   "first_seen": "2026-11-25T15:57-07:00",
-   "summary": "🚀 Vancouver's Biggest Tech x Beauty Event 🚀 Join us Dec 8 (5-8 PM Vancouver) for The Next Dimension of Glow—an exclusive fusion of K-Beauty …"
   },
   {
    "id": "08cb734a9bda",
@@ -2653,15 +2683,30 @@ window.EVENTS_DATA = {
    "summary": "SUM OF FIVE | Vancouver's Hottest Networking Event For Young Professionals"
   },
   {
+   "id": "72a861391b99",
+   "title": "Founders Dinner: Vancouver Edition",
+   "start": "2026-12-09T18:00-07:00",
+   "end": "2026-12-09T21:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$262.5 cad",
+   "is_free": false,
+   "description": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This evening is designed to bring together a curated group of founders to share real stories, connect meaningfully, and discuss what’s happening in our businesses and industries right now. We'll kick things off with a seated dinner and flow into an open discussion around growth, challenges, and opportunity. Who It's For ✅ Company founders, exited founders, VCs and similar ✅ Actively building or scaling something ambitious ✅ Attending Web Summit or based in the local startup ecosystem ✅ Down to skip the small talk and have real conversations We're curating a diverse room across industries, stages, and experiences — apply and tell us why you should be in the room. -- Connect with your hosts: Graeme Barlow CEO @ Iversoft | Multi-exit, 8-figure founder | Founder of FounderLink & on a mission to help 1,000 founders pass their first $1 million in revenue...and scale 🚀 https://www.linkedin.com/in/graemebarlow Shawna Tregunna CEO @ Acclivity Agency | Co-Founder @ FounderLink | 2x Exits | 40U40 | Supporting Growth Stage B2B Technical & Industrial Companies | Gives a Damn https://www.linkedin.com/in/shawnaactually",
+   "url": "https://luma.com/3039ko17",
+   "source": "luma-tech",
+   "first_seen": "2026-11-04T15:26-07:00",
+   "summary": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This…"
+  },
+  {
    "id": "e1f7643864ac",
    "title": "How Quality Engineering Shapes Architecture, Scalability & Business Outcomes | 7th Vancouver Meetup",
    "start": "2026-12-09T18:00-07:00",
    "end": "2026-12-09T20:00-07:00",
-   "venue": "732 Richards St #301, Vancouver, BC V6B 1Z3, Canada",
+   "venue": "320 Granville St, Vancouver, BC V6C 1S9, Canada",
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "What if Quality Engineering could prevent problems before they even become part of the software? Quality Assurance is often associated with finding defects and validating functionality. But its contribution can begin much earlier, by identifying risks, challenging assumptions, and influencing architectural and engineering decisions. At The Test Tribe’s 7th Vancouver Meetup, Nikunj Shah will explore how Quality Engineering professionals can move beyond traditional testing responsibilities to influence architecture, scalability, engineering practices, and business outcomes. 𝗦𝗲𝘀𝘀𝗶𝗼𝗻: Beyond Testing: How Quality Engineering Shapes Architecture, Scalability & Business Outcomes Speaker: Nikunj Shah, Technology and Quality Engineering Leader With over 16 years of experience across software engineering, quality assurance, test automation, and engineering management, Nikunj has held leadership roles at organisations including Amazon, Lululemon, and Aritzia. Drawing from his experience, he will share practical examples of how QA professionals can influence engineering decisions, from identifying risks in third-party dependencies and recommending abstraction layers to addressing scalability challenges and advocating for better release practices. 𝗧𝗵𝗲 𝘀𝗲𝘀𝘀𝗶𝗼𝗻 𝘄𝗶𝗹𝗹 𝗰𝗼𝘃𝗲𝗿: How early QA involvement in requirements and design can prevent defects and costly rework. How Quality Engineering can influence architectural decisions, scalability, and long-term maintainability. Why quality needs to be a shared responsibility across Product, Development, QA, and Operations. How QA leaders can influence stakeholders and measure quality beyond test coverage and defect counts. 𝗘𝘃𝗲𝗻𝘁 𝗗𝗲𝘁𝗮𝗶𝗹𝘀 Date: 9 December 2026 Time: 06:00 PM – 08:00 PM PST Venue: 732 Richards St #301, Vancouver, BC V6B 1B3, Canada A look back We've done this before!. Here's what our monthly meetups usually look like - expect more of this. About The Test Tribe The Test Tribe is the world's largest software testing community, empowering testers globally since 2018. With 980+ events and 175K+ members across 130+ countries, we bring software professionals together to learn, grow, and connect through meetups, conferences, cohorts, masterclasses, and more. Become a Speaker at The Test Tribe Events Wish to share your insights with the community at a future event? Submit your talk idea here, and if it resonates with the perspective we are trying to build at our events, our team will connect with you. By RSVPing, you agree to our Terms & Conditions and Privacy Policy and consent to be contacted by The Test Tribe and our event partners.",
+   "description": "What if Quality Engineering could prevent problems before they even become part of the software? Quality Assurance is often associated with finding defects and validating functionality. But its contribution can begin much earlier, by identifying risks, challenging assumptions, and influencing architectural and engineering decisions. At The Test Tribe’s 7th Vancouver Meetup, Nikunj Shah will explore how Quality Engineering professionals can move beyond traditional testing responsibilities to influence architecture, scalability, engineering practices, and business outcomes. 𝗦𝗲𝘀𝘀𝗶𝗼𝗻: Beyond Testing: How Quality Engineering Shapes Architecture, Scalability & Business Outcomes Speaker: Nikunj Shah, Technology and Quality Engineering Leader With over 16 years of experience across software engineering, quality assurance, test automation, and engineering management, Nikunj has held leadership roles at organisations including Amazon, Lululemon, and Aritzia. Drawing from his experience, he will share practical examples of how QA professionals can influence engineering decisions, from identifying risks in third-party dependencies and recommending abstraction layers to addressing scalability challenges and advocating for better release practices. 𝗧𝗵𝗲 𝘀𝗲𝘀𝘀𝗶𝗼𝗻 𝘄𝗶𝗹𝗹 𝗰𝗼𝘃𝗲𝗿: How early QA involvement in requirements and design can prevent defects and costly rework. How Quality Engineering can influence architectural decisions, scalability, and long-term maintainability. Why quality needs to be a shared responsibility across Product, Development, QA, and Operations. How QA leaders can influence stakeholders and measure quality beyond test coverage and defect counts. 𝗘𝘃𝗲𝗻𝘁 𝗗𝗲𝘁𝗮𝗶𝗹𝘀 Date: 9 December 2026 Time: 06:00 PM – 08:00 PM PST Venue: 320 Granville St, Vancouver, BC V6C 1S9, Canada A look back We've done this before!. Here's what our monthly meetups usually look like - expect more of this. About The Test Tribe The Test Tribe is the world's largest software testing community, empowering testers globally since 2018. With 980+ events and 175K+ members across 130+ countries, we bring software professionals together to learn, grow, and connect through meetups, conferences, cohorts, masterclasses, and more. Become a Speaker at The Test Tribe Events Wish to share your insights with the community at a future event? Submit your talk idea here, and if it resonates with the perspective we are trying to build at our events, our team will connect with you. By RSVPing, you agree to our Terms & Conditions and Privacy Policy and consent to be contacted by The Test Tribe and our event partners.",
    "url": "https://luma.com/ttt-7th-vancouver",
    "source": "luma-tech",
    "first_seen": "2026-11-18T14:43-07:00",
@@ -2696,21 +2741,6 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "Hello Everyone, VanRuby will once again join multiple tech groups in the annual year-end celebration. Ruby, JS, Cloud, Product, Leadership, …"
-  },
-  {
-   "id": "72a861391b99",
-   "title": "Founders Dinner: Vancouver Edition",
-   "start": "2026-12-09T18:00-07:00",
-   "end": "2026-12-09T21:00-07:00",
-   "venue": "Vancouver, BC",
-   "city": "Vancouver, BC",
-   "price_text": "$262.5 cad",
-   "is_free": false,
-   "description": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This evening is designed to bring together a curated group of founders to share real stories, connect meaningfully, and discuss what’s happening in our businesses and industries right now. We'll kick things off with a seated dinner and flow into an open discussion around growth, challenges, and opportunity. Who It's For ✅ Company founders, exited founders, VCs and similar ✅ Actively building or scaling something ambitious ✅ Attending Web Summit or based in the local startup ecosystem ✅ Down to skip the small talk and have real conversations We're curating a diverse room across industries, stages, and experiences — apply and tell us why you should be in the room. -- Connect with your hosts: Graeme Barlow CEO @ Iversoft | Multi-exit, 8-figure founder | Founder of FounderLink & on a mission to help 1,000 founders pass their first $1 million in revenue...and scale 🚀 https://www.linkedin.com/in/graemebarlow Shawna Tregunna CEO @ Acclivity Agency | Co-Founder @ FounderLink | 2x Exits | 40U40 | Supporting Growth Stage B2B Technical & Industrial Companies | Gives a Damn https://www.linkedin.com/in/shawnaactually",
-   "url": "https://luma.com/3039ko17",
-   "source": "luma-tech",
-   "first_seen": "2026-11-04T15:26-07:00",
-   "summary": "Founders Dinner in Vancouver – Wednesday, December 9th Connect with Founders Who Get It Join us for real conversations and real growth. This…"
   },
   {
    "id": "db9c06c7366e",
@@ -2826,11 +2856,11 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "On Fri Dec 11, we're closing out the year with a Fri AI Lab Christmas Special. You can now build a real business as a team of one, with AI doing work that used to take a whole team. Come hear how, then celebrate with the community. 🎯 Featured talk: Solo Entrepreneurs in the Age of AI Hussein Hallak, former GM and Head Mentor at Launch Academy, has built 22 businesses across 3 countries. In a 30 minute talk, he'll share: ✅ What one person can now build alone ✅ Where AI really saves you time ✅ How to choose work that fits your life ✅ What he'd do if he were starting today Then it's Q&A with Hussein, followed by festive time to connect with fellow builders. 📅 Date: Fri Dec 11 ⏰ Time: 4:00 to 6:00pm PT 📍 Venue: AIC, Alexander College, 570 Dunsmuir St, 8th Floor, Vancouver ------------------------ 🙋 Who is this for? Solo founders, freelancers, side-project builders, and anyone curious about going solo. No business yet? Perfect, come get inspired. 🎉 Why a Christmas Special? It's our way to celebrate everyone who built, pitched, and supported at Fri AI Lab this year, and to start 2027 with fresh ideas. ------------------------ What to bring: 💡 One question for Hussein 🤝 A friend who's thinking about going solo 🎄 Your festive spirit (Santa hats welcome!) Agenda: 4:00pm Welcome 4:10pm Solo Entrepreneurs in the Age of AI by Hussein Hallak (30mins) 4:40pm Q&A 5:00pm Celebrate and connect 5:50pm Wrap Up 6:00pm End Come for the talk. Stay for the celebration. 🎄 #FridayAILab #SoloEntrepreneur #AIStartups #VancouverAI #VancouverTech Collaborator: AIC (Alexander Innovation Centre)",
+   "description": "On Dec 11 (Fri), we're closing out the year with a Fri AI Lab Christmas Special. You can now build a real business as a team of one, with AI doing work that used to take a whole team. Come hear how, then celebrate with the community. 🎯 Featured talk: Solo Entrepreneurs in the Age of AI Hussein Hallak, former GM and Head Mentor at Launch Academy, has built 22 businesses across 3 countries. In a 30 minute talk, he'll share: ✅ What one person can now build alone ✅ Where AI really saves you time ✅ How to choose work that fits your life ✅ What he'd do if he were starting today Then it's Q&A with Hussein, followed by festive time to connect with fellow builders. 📅 Date: Dec 11 (Fri) ⏰ Time: 4-6pm 📍 Venue: AIC, Alexander College, 570 Dunsmuir St, 8th Floor, Vancouver ------------------------ 🙋 Who is this for? Solo founders, freelancers, side-project builders, and anyone curious about going solo. No business yet? Perfect, come get inspired. 🎉 Why a Christmas Special? It's our way to celebrate everyone who built, pitched, and supported at Fri AI Lab this year, and to start 2027 with fresh ideas. ------------------------ What to bring: 💡 One question for Hussein 🤝 A friend who's thinking about going solo 🎄 Your festive spirit (Santa hats welcome!) Agenda: 4:00pm Welcome 4:10pm Solo Entrepreneurs in the Age of AI by Hussein Hallak (30mins) 4:40pm Q&A 5:00pm Celebrate and connect 5:50pm Wrap Up 6:00pm End Come for the talk. Stay for the celebration. 🎄 #FridayAILab #SoloEntrepreneur #AIStartups #VancouverAI #VancouverTech Venue Sponsor: AIC (Alexander Innovation Centre)",
    "url": "https://luma.com/d8b4uz3l",
    "source": "luma-ai",
    "first_seen": "2026-11-28T14:35-07:00",
-   "summary": "On Fri Dec 11, we're closing out the year with a Fri AI Lab Christmas Special. You can now build a real business as a team of one, with AI d…"
+   "summary": "On Dec 11 (Fri), we're closing out the year with a Fri AI Lab Christmas Special. You can now build a real business as a team of one, with AI…"
   },
   {
    "id": "4fe33f0e65ac",
@@ -2961,7 +2991,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "$40 cad",
    "is_free": false,
-   "description": "Vancouver AI welcomes the full spectrum... builders, artists, researchers, students, public servants, founders, the AI-curious, and the beautifully confused. This is a monthly room to swap notes, demo work, and argue productively about the future. Over the Hill Kris turns 50 this month, and we're celebrating the only way we know how: with this community, a pile of pierogies, and a little Solstice Festivus energy for the darkest week of the year. We're handing out the Squatchies again too. Year two of the BC + AI Ecosystem Awards, for the people who hold this community together. And there's a secret guest star. We're not saying who. You'll want to be there. THE FLOW 6:00 PM, doors: pierogies, name tags, and finding your people. 7:00 PM, program: community announcements, the secret guest star, the Squatchies, and a little Solstice Festivus. Later: cake and toasts for Kris's 50th. Pierogies, round two. 10:00 PM: everybody out. Come late. Leave early. Nobody keeps score. Getting there: the #2 and #32 buses stop a 5-minute walk away, and the False Creek Ferry drops off at Vanier Park. Pay parking is in Lot 60 (EasyPark, by app or kiosk). Photos and video: the night is photographed and recorded for the community archive. If you'd rather stay out of frame, tell a volunteer at the door. Keep connected: Membership · Upcoming events · Community news See you in the room. 🖤❤️✊ Kris Krüg & the Vancouver AI Community The Sponsors Big thanks to the folks helping keep the lights on, the doors open, and the community infrastructure real: Intellomx: Simon Haworth's crew is building an AI-powered drug discovery platform across transcriptomic, genomic, and proteomic data. Deep science, local roots, real support for the ecosystem. Internet Archive Canada: Andrea Mills and the crew at The Permanent are preserving decades of the open internet while more knowledge disappears behind paywalls. They are also co-creating the Archive Builders Micro-Fellowship with us. Community Partners Metacreation Lab for Creative AI: Professor Philippe Pasquier and his lab are leading research in AI-driven creative systems, generative art, and computational creativity at School of Interactive Arts & Technology at Simon Fraser University. Creative Mornings Vancouver: 14 years building Vancouver's creative community since before \"community building\" was a LinkedIn buzzword, and they let us cross-pollinate networks because they get that rising tides lift all boats. HR MacMillan Space Centre: Our venue partner who hosts us every month and doesn't kick us out when conversations run past 10 PM. They're Vancouver's gateway to innovation and space education, making science accessible to everyone from kids to cosmos-obsessed adults. Ethos Lab: Vancouver's Black + Indigenous youth-led studio on Main St where teens ship real products. Running AI Studios + Friday Night AI Experimentation Labs (Jan–Jun 2026) for BIPOC youth (14–24), plus the Blackathon in February honouring Hogan’s Alley. About Vancouver AI Vancouver AI is a neural network of curious humans mapping the terrain between technology and consciousness. We bridge art galleries and research labs, corporate towers and garage workshops because the future doesn’t get built in one kind of room. We run monthly gatherings where builders, researchers, artists, educators, founders, and students trade demos, tools, ethics, and hard questions. No gatekeeping. No outside agenda. Just a self-organizing community that gives a damn about where this revolution goes and who gets to steer. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "description": "Vancouver AI welcomes the full spectrum... builders, artists, researchers, students, public servants, founders, the AI-curious, and the beautifully confused. This is a monthly room to swap notes, demo work, and argue productively about the future. Over the Hill Kris turns 50 this month, and we're celebrating the only way we know how: with this community, a pile of pierogies, and a little Solstice Festivus energy for the darkest week of the year. We're handing out the Squatchies again too. Year two of the BC + AI Ecosystem Awards, for the people who hold this community together. The lineup Morten Rand-Hendriksen | Morten’s 2027 AI Predictions Morten Rand-Hendriksen is one of Vancouver AI’s own and a leading voice on human-centred AI. He teaches people around the world and speaks plainly about who gets a say in how AI is built and used. We’ve asked him what mattered in 2026, what he sees coming in 2027, and where he’d put his energy next year. We’d love to make predictions a December tradition at Vancouver AI. Morten gets the first word. Stage photo by Olivier Gobet, cropped and toned. CC BY 2.0 Kris Krüg | Host Kris hosts the meetup, hands out the Squatchies and turns 50. Come have a pierogi with him. THE FLOW 6:00 PM, doors: pierogies, name tags, and finding your people. 7:00 PM, program: Community announcements, Morten’s 2027 AI Predictions, the Squatchies and a little Solstice Festivus. Later: cake and toasts for Kris's 50th. Pierogies, round two. 10:00 PM: everybody out. Come late. Leave early. Nobody keeps score. Getting there: the #2 and #32 buses stop a 5-minute walk away, and the False Creek Ferry drops off at Vanier Park. Pay parking is in Lot 60 (EasyPark, by app or kiosk). Photos and video: the night is photographed and recorded for the community archive. If you'd rather stay out of frame, tell a volunteer at the door. Keep connected: Membership · Upcoming events · Community news See you in the room. 🖤❤️✊ Kris Krüg & the Vancouver AI Community The Sponsors Big thanks to the folks helping keep the lights on, the doors open, and the community infrastructure real: Internet Archive Canada: Andrea Mills and the crew at The Permanent are preserving decades of the open internet while more knowledge disappears behind paywalls. They are also co-creating the Archive Builders Micro-Fellowship with us. Community Partners Metacreation Lab for Creative AI: Professor Philippe Pasquier and his lab are leading research in AI-driven creative systems, generative art, and computational creativity at School of Interactive Arts & Technology at Simon Fraser University. Creative Mornings Vancouver: 14 years building Vancouver's creative community since before \"community building\" was a LinkedIn buzzword, and they let us cross-pollinate networks because they get that rising tides lift all boats. HR MacMillan Space Centre: Our venue partner who hosts us every month and doesn't kick us out when conversations run past 10 PM. They're Vancouver's gateway to innovation and space education, making science accessible to everyone from kids to cosmos-obsessed adults. Ethos Lab: Vancouver's Black + Indigenous youth-led studio on Main St where teens ship real products. Running AI Studios + Friday Night AI Experimentation Labs (Jan–Jun 2026) for BIPOC youth (14–24), plus the Blackathon in February honouring Hogan’s Alley. About Vancouver AI Vancouver AI is a neural network of curious humans mapping the terrain between technology and consciousness. We bridge art galleries and research labs, corporate towers and garage workshops because the future doesn’t get built in one kind of room. We run monthly gatherings where builders, researchers, artists, educators, founders, and students trade demos, tools, ethics, and hard questions. No gatekeeping. No outside agenda. Just a self-organizing community that gives a damn about where this revolution goes and who gets to steer. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
    "url": "https://luma.com/dec-vanai",
    "source": "luma-ai",
    "first_seen": "2026-11-27T15:31-07:00",
@@ -3163,6 +3193,21 @@ window.EVENTS_DATA = {
    "summary": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup"
   },
   {
+   "id": "43e78def2d7b",
+   "title": "AI Builder Series",
+   "start": "2027-01-07T10:00-07:00",
+   "end": "2027-01-07T14:00-07:00",
+   "venue": "BCIT Downtown Campus, 555 Seymour St, Vancouver, BC V6B 1Y7, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "",
+   "url": "https://luma.com/otpagsg8",
+   "source": "luma-ai",
+   "first_seen": "2026-11-30T21:29-07:00",
+   "summary": ""
+  },
+  {
    "id": "0961fb3136a4",
    "title": "Startup Networking Vancouver: Founders, Investors & Talent Mixer",
    "start": "2027-01-07T19:00-07:00",
@@ -3206,6 +3251,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "Indigenous Tech Circle — Strengthening Pathways, Shaping Futures We're the nation's largest Indigenous-led tech community. Professionals, fo…"
+  },
+  {
+   "id": "8e36055c1793",
+   "title": "Coffee with Vancouver Tech Leaders",
+   "start": "2027-01-27T09:00-07:00",
+   "end": "2027-01-27T10:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "I got some good news and bad news. The good news: there's dozens of incredible BC Tech Ecosystem Leaders. The bad news: they're hiding away in nooks of Vancouver and hard to meet up with busy calendars and full lives. The proposal: a no-agenda, casual monthly coffee hangout for BC Tech Ecosystem Leaders (Accelerators, Programs, VCs, Incubators) to reconnect, chat life and share notes on what we're all learning. We'll buy the coffee if you bring the vibes. Co-hosted by Tomica Divic at Innovate BC and Delaney Hunt at League of Innovators. Know someone we should invite? Send us a note (delaney@loi.ac), and we'll add them to the monthly invite. Thanks to Innovate BC for sponsoring.",
+   "url": "https://luma.com/h068oiip",
+   "source": "luma-tech",
+   "first_seen": "2026-11-30T21:29-07:00",
+   "summary": "I got some good news and bad news. The good news: there's dozens of incredible BC Tech Ecosystem Leaders. The bad news: they're hiding away …"
   },
   {
    "id": "e58d9fa41d58",
