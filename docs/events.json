@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:50-07:00",
+ "generated_at": "2026-12-05T14:44-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 39
+   "count": 35
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "productbc",
@@ -2541,7 +2541,7 @@
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Build an AI agent and demo it in a day. Join us in Vancouver on Dec 5 for the Agent Building Competition with Cognition, Keiki and Vercel. For the new Eve prize track, build with Keiki on top of Eve. Eve runs your agent, and Keiki gives it an iMessage inbox so people can text it. Vercel also has a separate prize track and is providing AI Gateway credits for builders. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 10:00 a.m. Welcome and kickoff 10:15–10:35 a.m. Keiki workshop (tentative) 10:35 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,000 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Vercel prize track Each member of the winning Vercel-track team receives US$600 in AI Gateway credits (US$50/month for 12 months) and US$1,200 in Vercel platform credits (US$200/month for 6 months). Vercel-track teams can have up to four people. Credits are issued individually and are not split among teammates. In the separate Eve prize track, you can build with Keiki on top of Eve and demo your agent over iMessage. We’ll share track details with participants. Credits for builders Participants receive Devin and Keiki credits at check-in. Vercel is providing US$50 in AI Gateway credits per builder and Vercel Pro trials for builders who aren’t already on Pro. We’ll share redemption instructions with participants once they’re available. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
+   "description": "Build an AI agent and demo it in a day. Join us in Vancouver on Dec 5 for the Agent Building Competition with Cognition, Keiki and Vercel. For the new Eve prize track, build with Keiki on top of Eve. Eve runs your agent, and Keiki gives it an iMessage inbox so people can text it. Vercel also has a separate prize track and is providing AI Gateway credits for builders. When & where Saturday, December 5, 2026 · 9 a.m. to 7 p.m. All times are Vancouver local time. 322 Water St #400, Vancouver, BC V6B 1B6 Fourth floor, Unit 400. What to expect A focused day of building around a real business problem. Time to develop your agent and prepare a working demo. Project demos, judging and a closing awards session. Schedule Proposed schedule, subject to change. All times are Vancouver local time. 9:00 a.m. Check-in 9:30 a.m. Welcome and kickoff 9:45 a.m. Keiki workshop (tentative) 10:00 a.m. Building begins 12:30 p.m. Lunch break 4:30 p.m. Project submissions 5:00–6:30 p.m. Demos and judging 6:30 p.m. Awards and wrap-up Prizes $1,500 total cash prizes $2,000 in Keiki credits $2,000 in Devin Cloud credits Vercel prize track Each member of the winning Vercel-track team receives US$600 in AI Gateway credits (US$50/month for 12 months) and US$1,200 in Vercel platform credits (US$200/month for 6 months). Vercel-track teams can have up to four people. Credits are issued individually and are not split among teammates. In the separate Eve prize track, you can build with Keiki on top of Eve and demo your agent over iMessage. We’ll share track details with participants. Credits for builders Participants receive Devin and Keiki credits at check-in. Vercel is providing US$50 in AI Gateway credits per builder and Vercel Pro trials for builders who aren’t already on Pro. We’ll share redemption instructions with participants once they’re available. What to build Build a practical AI agent on Keiki that solves a real problem. Your demo should make the task clear, show the agent working and explain its human-approval steps and failure handling. Final competition rules, submission requirements and judging criteria will be shared before the event. Who should apply Builders, developers, designers and people with a concrete business problem they want to solve. Tell us what you plan on building and what experience you bring so we can put together a focused, collaborative room. Teams are welcome. Each participant must register separately. Registration & preparation Registration is free and requires host approval. A request to join is an application, not a confirmed place. Look for your approval confirmation before attending. Bring your laptop and charger, a project idea and any materials you need to build. Food preferences and allergies can be shared optionally in the registration form for catering planning. Catering arrangements are still to be confirmed; dietary accommodations cannot be guaranteed. Photography consent is a separate, optional choice. Saying no or leaving it blank does not affect your application or attendance. If you have questions about building access or accessibility, contact the host before attending. Final arrival and access details will be shared before the event.",
    "url": "https://luma.com/vanspace-bkv7",
    "source": "luma-ai",
    "first_seen": "2026-11-12T07:49-07:00",
@@ -2743,6 +2743,21 @@
    "summary": "SUM OF FIVE | Vancouver's Hottest Networking Event For Young Professionals"
   },
   {
+   "id": "8e73a37b43fb",
+   "title": "[VASH] Vancouver AI Safety Weekly Meetup & Coworking",
+   "start": "2026-12-09T17:30-07:00",
+   "end": "2026-12-09T19:30-07:00",
+   "venue": "Waves Coffee House - Howe, 900 Howe St Suite 100, Vancouver, BC V6Z 2M4, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governance, or policy, exploring the field, or simply looking to connect with the local AI safety community, we'd love to see you. There's no formal agenda or preparation needed, just a friendly space to meet people, exchange ideas, and catch up with the community. Krystal, VASH's Co-Founder and Executive Director, will be there from 5:30 to 7:30 PM. Feel free to drop in whenever works for you and stay for as long as you'd like! Attendance is free, but we kindly ask that everyone purchase food and/or a drink to support our host venue. Come as you are. We look forward to seeing you! Have you joined our mailing list yet? We share upcoming events, opportunities, and other updates relevant to Vancouver's AI safety community. Join our mailing list and follow us on LinkedIn to stay connected! Join our mailing list Follow us on LinkedIn",
+   "url": "https://luma.com/sylk97l0",
+   "source": "luma-ai",
+   "first_seen": "2026-12-05T14:44-07:00",
+   "summary": "Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governa…"
+  },
+  {
    "id": "8a1471960b5a",
    "title": "Learn & Build: Biotech thinking & decisions in this brave new world",
    "start": "2026-12-09T17:45-07:00",
@@ -2938,21 +2953,6 @@
    "summary": "Surround yourself with top ecommerce founders and operators at one of Vancouver's hottest venues. 🚀 Hosted by the Ecom Network, this high-en…"
   },
   {
-   "id": "fba85f6fd598",
-   "title": "HiredX #12 - Tech Speed Networking (Recruiters)",
-   "start": "2026-12-11T16:00-07:00",
-   "end": "2026-12-11T19:00-07:00",
-   "venue": "Vancouver, BC",
-   "city": "Vancouver, BC",
-   "price_text": "$100 cad",
-   "is_free": false,
-   "description": "About this Event: HiredX is a quarterly speed-networking event where tech candidates with 2+ years of experience can meet with tech recruiters IRL. We're creating a space for community and connection. In our last event, we were joined by +15 Tech Recruiters from companies like Global Relay, Rivian, Amazon, Velora, and more! What to expect? Open Networking Recruiter Spotlight Blindfolded Interviews (Live on Stage) Speed Networking Career Corner: 1-on-1 with Coaches Free water & snacks Total - 180 min (3 hrs) Who is it for? Tech Recruiters looking to hire or who want to connect for future openings. Tech Candidates with min 2 years of experience Benefit for Recruiters Company Brand Awareness Recruiter Personal Branding Support Jobs Ecosystem Network with Top Tech Recruiters Curated Room of +80 intermediate/senior Candidates Access to the HiredX talent pool (+500 techies) Where: Downtown, Vancouver What is Open Networking? No structure, just meet whoever you wantDevelopers: Blue UI/UX Designers: Green Data Science: Yellow Cybersecurity: Orange Other Tech Roles: Red Recruiters | HR | Coaches: Custom tags Thanks to our Sponsors and Partners: NYIT Vancouver: Home to graduate programs in Computer Science, Data Science, Cybersecurity, and MBA, NYIT Vancouver has been a hub for internationally trained tech professionals in the city for over two decades. We’re grateful to have their space and support for HiredX #12. ISSofBC Career Services: A trusted resource for newcomers and job seekers, providing expert career guidance, skills training, and employment support to help professionals thrive in Canada. KATEC (Korean Association of Technology Canada): A community advancing tech collaboration and mentorship across Canada, hosting KATEC Connect 2025 and programs that empower builders to learn, ship, and grow together. VanJS: Vancouver’s JavaScript community. Monthly talks, workshops, and demos that bring together JS engineers, front-end devs, and web enthusiasts to share, learn, and build. Code for BC: A volunteer-driven community that hosts coding events, hackathons, and developer meetups across British Columbia, fostering collaboration, learning, and best practices within the local tech ecosystem. K-bang: Connecting Korean professionals and creators across North America, supporting cultural exchange, networking, and growth. Refund Policy: Tickets for HiredX are non-refundable.",
-   "url": "https://luma.com/iwhg9j9l",
-   "source": "luma-tech",
-   "first_seen": "2026-12-03T09:32-07:00",
-   "summary": "About this Event: HiredX is a quarterly speed-networking event where tech candidates with 2+ years of experience can meet with tech recruite…"
-  },
-  {
    "id": "ac1502490189",
    "title": "HiredX #12 - Tech Speed Networking (Candidates)",
    "start": "2026-12-11T16:00-07:00",
@@ -2966,6 +2966,21 @@
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": "About this Event Applying to jobs and never hearing back? Sending dozens of resumes and still struggling to get in front of recruiters? Many…"
+  },
+  {
+   "id": "fba85f6fd598",
+   "title": "HiredX #12 - Tech Speed Networking (Recruiters)",
+   "start": "2026-12-11T16:00-07:00",
+   "end": "2026-12-11T19:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$100 cad",
+   "is_free": false,
+   "description": "About this Event: HiredX is a quarterly speed-networking event where tech candidates with 2+ years of experience can meet with tech recruiters IRL. We're creating a space for community and connection. In our last event, we were joined by +15 Tech Recruiters from companies like Global Relay, Rivian, Amazon, Velora, and more! What to expect? Open Networking Recruiter Spotlight Blindfolded Interviews (Live on Stage) Speed Networking Career Corner: 1-on-1 with Coaches Free water & snacks Total - 180 min (3 hrs) Who is it for? Tech Recruiters looking to hire or who want to connect for future openings. Tech Candidates with min 2 years of experience Benefit for Recruiters Company Brand Awareness Recruiter Personal Branding Support Jobs Ecosystem Network with Top Tech Recruiters Curated Room of +80 intermediate/senior Candidates Access to the HiredX talent pool (+500 techies) Where: Downtown, Vancouver What is Open Networking? No structure, just meet whoever you wantDevelopers: Blue UI/UX Designers: Green Data Science: Yellow Cybersecurity: Orange Other Tech Roles: Red Recruiters | HR | Coaches: Custom tags Thanks to our Sponsors and Partners: NYIT Vancouver: Home to graduate programs in Computer Science, Data Science, Cybersecurity, and MBA, NYIT Vancouver has been a hub for internationally trained tech professionals in the city for over two decades. We’re grateful to have their space and support for HiredX #12. ISSofBC Career Services: A trusted resource for newcomers and job seekers, providing expert career guidance, skills training, and employment support to help professionals thrive in Canada. KATEC (Korean Association of Technology Canada): A community advancing tech collaboration and mentorship across Canada, hosting KATEC Connect 2025 and programs that empower builders to learn, ship, and grow together. VanJS: Vancouver’s JavaScript community. Monthly talks, workshops, and demos that bring together JS engineers, front-end devs, and web enthusiasts to share, learn, and build. Code for BC: A volunteer-driven community that hosts coding events, hackathons, and developer meetups across British Columbia, fostering collaboration, learning, and best practices within the local tech ecosystem. K-bang: Connecting Korean professionals and creators across North America, supporting cultural exchange, networking, and growth. Refund Policy: Tickets for HiredX are non-refundable.",
+   "url": "https://luma.com/iwhg9j9l",
+   "source": "luma-tech",
+   "first_seen": "2026-12-03T09:32-07:00",
+   "summary": "About this Event: HiredX is a quarterly speed-networking event where tech candidates with 2+ years of experience can meet with tech recruite…"
   },
   {
    "id": "9a91c42fad81",
@@ -3266,6 +3281,21 @@
    "source": "luma-tech",
    "first_seen": "2026-11-22T13:36-07:00",
    "summary": ""
+  },
+  {
+   "id": "e0cb81ed22d2",
+   "title": "Build Your Own Personal AI Assistant (like Muse)",
+   "start": "2026-12-20T10:30-07:00",
+   "end": "2026-12-20T14:30-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$35 cad",
+   "is_free": false,
+   "description": "Build Your Own Personal AI Assistant 🗓️ Sunday, December 20 · 10:30 AM to 2:30 PM 📍 University Canada West (UCW), Vancouver House campus, classroom E306 1461 Granville Street, Vancouver Please arrive at 10:30 AM. Doors close at 10:40 AM sharp. About the Workshop Imagine starting your day with a short briefing that tells you what’s on your calendar, which emails need a reply, and what to prepare for your next meeting. In this hands-on Vancouver AI Meetup workshop, you’ll build a personal AI assistant inspired by Muse using Claude Code or OpenAI Codex in Visual Studio Code. We’ll build a working prototype together, then you’ll customize it for your own routine. Coders and non-coders are welcome. What Your Assistant Can Do Your assistant can review the calendar events and emails you choose to share and help you: Get a daily briefing. See your schedule, important messages, and priorities in one place. Get suggestions. Spot scheduling conflicts, find time for focused work, and decide which follow-ups to prioritize. Draft emails. Prepare replies and follow-ups using the context from an email thread, ready for you to review. Analyze your week. See where your time went, identify recurring requests, and find action items that are still open. 💻 What to Bring Bring your laptop and charger. Install Visual Studio Code and add either the Claude Code or OpenAI Codex extension. You’ll need an active subscription for the tool you choose. Sign in and send a test prompt from the extension before the workshop. Recommended: Use a separate Gmail account that contains no private information. Add a few sample emails and calendar events you’re comfortable having the AI analyze during the workshop. 🕒 Schedule 10:30–10:45 AM | Welcome and setup 10:45–11:15 AM | Live demo of a personal AI assistant 11:15 AM–12:15 PM | Guided build 12:15–12:45 PM | Lunch break 12:45–2:00 PM | Customize and test your assistant with hands-on support 2:00–2:30 PM | Project demos and wrap-up Facilitator Issam Laradji is a Research Scientist at ServiceNow Research, an Adjunct Professor at the University of British Columbia, and an organizer of the Vancouver AI Meetup. His research focuses on building AI agents and developing benchmarks to evaluate how well they perform on real-world tasks. He has authored more than 50 publications, with work presented at NeurIPS, ICML, ICLR, and CVPR. LinkedIn About Vancouver AI Meetup Since November 2024, the Vancouver AI Meetup has brought together Vancouver’s AI community through talks, paper reading groups, and hands-on workshops. Vancouver AI Meetup 🎓 About University Canada West Founded in 2004, University Canada West is an independent university in downtown Vancouver. It offers undergraduate and graduate programs, including a Bachelor of Commerce and an MBA. Its Vancouver House campus opened in October 2020 and is part of the development designed by architect Bjarke Ingels and his firm, BIG. About UCW · Vancouver House campus",
+   "url": "https://luma.com/tzzsxcoq",
+   "source": "luma-ai",
+   "first_seen": "2026-12-05T14:44-07:00",
+   "summary": "Build Your Own Personal AI Assistant 🗓️ Sunday, December 20 · 10:30 AM to 2:30 PM 📍 University Canada West (UCW), Vancouver House campus, cl…"
   },
   {
    "id": "7d6c131a59eb",
