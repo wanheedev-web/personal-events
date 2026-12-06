@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-05T14:44-07:00",
+ "generated_at": "2026-12-06T14:39-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 35
+   "count": 32
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "productbc",
