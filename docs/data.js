@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-09T21:56-07:00",
+ "generated_at": "2026-12-10T23:59-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "productbc",
@@ -2969,18 +2969,18 @@ window.EVENTS_DATA = {
   },
   {
    "id": "c51643871797",
-   "title": "White-Hat Security Community - Monthly Coffee Chat (#22) - Topic TBD",
+   "title": "White-Hat Security Community - Monthly Coffee Chat (#22) - 🎅 2026 Wrapped - The Naughty or Nice Edition",
    "start": "2026-12-12T12:00-07:00",
    "end": "2026-12-12T14:00-07:00",
    "venue": "Deville Coffee - The Post, 366 Dunsmuir St, Vancouver, BC V6B 0T5, Canada",
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is TBD - check back in soon! This is an informal and welcoming coffee chat where cyber security professionals from all backgrounds can connect, share experiences, and build lasting relationships in a relaxed atmosphere. Whether you're just starting your journey in cyber security, transitioning from another field, or you're a seasoned expert, this event is designed for anyone passionate about the world of digital security. ☁️🔒 Grab your favorite drink - whether it’s coffee, tea, matcha, or juice - and dive into meaningful conversations about industry trends, career insights, personal stories, and the challenges and opportunities shaping the cyber security landscape. This is a safe, supportive space for learning, sharing, and connecting, no matter your experience, background, or role. Our goal is to foster a diverse, inclusive community where everyone feels valued, heard, and supported. Whether you’re seeking advice on breaking into the industry, eager to share best practices, or simply looking to connect with like-minded individuals, this is the perfect place for you. Come for the conversation, stay for the connections! ☕🔐 Who should attend: Cyber security and data privacy enthusiasts and professionals of all experience levels 👩‍💻👨‍💻 Those interested in expanding their network or learning from others 🌱💬 Anyone passionate about making the digital world safer! 🛡️ Professionals and enthusiasts in related areas including but not limited to secure software development, risk management, data governance, compliance, networking, intelligence, security software/hardware engineering, business continuity, cyber and privacy law, fraud prevention, or cyber insurance. 🔍 Who should not attend: Anyone intending to aggressively pitch themselves for jobs or promote products/services 🚫 Individuals who are not respectful of their peers 👎 Black hat hackers, of course! 👾 We look forward to seeing you there! 👀 For those that are new to the cyber security space or to the geographic area, I would also like to highlight a few other excellent cyber security communities that have been serving the Metro Vancouver region for years (to name some of my favorites): ISACA Vancouver Chapter (https://lu.ma/ISACA) VanCitySec (https://luma.com/vancitysec) DC604 (https://luma.com/dc604) OWASP Vancouver Chapter (https://www.eventbrite.com/o/120870731626) Women in CyberSecurity (WiCyS) Western Canada Affiliate (https://www.linkedin.com/company/wicys-western-canada-affiliate/) ISC2 Vancouver Chapter (https://infosecbc.org/category/events/) White Hat Cyber Crew (BCIT Student Club) (https://discord.com/invite/p4kFWtGUrD) Cyber Warriors (NYIT Student Club) (https://www.instagram.com/nyit_cyberwarriors/)",
+   "description": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is: 🎅 2026 Wrapped - The Naughty or Nice Edition 🎁 It's our last coffee chat of 2026, so we're doing what everyone does in December: a year-end Wrapped. Ours just happens to be the year in breaches. Forgotten databases full of data nobody used anymore, admin tokens that never expired, vendors with more access than anyone realized, and AI assistants that were a little too helpful to strangers. Then, because it's the season, the room decides who made the naughty list and who made the nice list. The twist: getting breached doesn't automatically put you on the naughty list. Some of 2026's biggest incidents came with some of its best responses. Some of the areas we'll be discussing: Which 2026 breach gets your vote for the top of the naughty list? Breached but handled it well: can a great response earn the nice list? Never-expiring tokens, forgotten databases, chatty AI assistants: which mistake felt most avoidable? If cyber security had a 2026 Wrapped, what would its top genre be? 🎄 Festive wear encouraged! This is an informal and welcoming coffee chat where cyber security professionals from all backgrounds can connect, share experiences, and build lasting relationships in a relaxed atmosphere. Whether you're just starting your journey in cyber security, transitioning from another field, or you're a seasoned expert, this event is designed for anyone passionate about the world of digital security. ☁️🔒 Grab your favorite drink - whether it’s coffee, tea, matcha, or juice - and dive into meaningful conversations about industry trends, career insights, personal stories, and the challenges and opportunities shaping the cyber security landscape. This is a safe, supportive space for learning, sharing, and connecting, no matter your experience, background, or role. Our goal is to foster a diverse, inclusive community where everyone feels valued, heard, and supported. Whether you’re seeking advice on breaking into the industry, eager to share best practices, or simply looking to connect with like-minded individuals, this is the perfect place for you. Come for the conversation, stay for the connections! ☕🔐 Who should attend: Cyber security and data privacy enthusiasts and professionals of all experience levels 👩‍💻👨‍💻 Those interested in expanding their network or learning from others 🌱💬 Anyone passionate about making the digital world safer! 🛡️ Professionals and enthusiasts in related areas including but not limited to secure software development, risk management, data governance, compliance, networking, intelligence, security software/hardware engineering, business continuity, cyber and privacy law, fraud prevention, or cyber insurance. 🔍 Who should not attend: Anyone intending to aggressively pitch themselves for jobs or promote products/services 🚫 Individuals who are not respectful of their peers 👎 Black hat hackers, of course! 👾 We look forward to seeing you there! 👀 For those that are new to the cyber security space or to the geographic area, I would also like to highlight a few other excellent cyber security communities that have been serving the Metro Vancouver region for years (to name some of my favorites): ISACA Vancouver Chapter (https://lu.ma/ISACA) VanCitySec (https://luma.com/vancitysec) DC604 (https://luma.com/dc604) OWASP Vancouver Chapter (https://www.eventbrite.com/o/120870731626) Women in CyberSecurity (WiCyS) Western Canada Affiliate (https://www.linkedin.com/company/wicys-western-canada-affiliate/) ISC2 Vancouver Chapter (https://infosecbc.org/category/events/) DMZ604 (https://luma.com/calendar/cal-nmALoHASvmHmUaO) White Hat Cyber Crew (BCIT Student Club) (https://discord.com/invite/p4kFWtGUrD) Cyber Warriors (NYIT Student Club) (https://www.instagram.com/nyit_cyberwarriors/)",
    "url": "https://luma.com/e6rj0ezj",
    "source": "luma-tech",
    "first_seen": "2026-11-28T14:35-07:00",
-   "summary": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is TBD - check back in soon…"
+   "summary": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is: 🎅 2026 Wrapped - The Na…"
   },
   {
    "id": "122f3f5624cb",
@@ -3021,11 +3021,26 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Some of the best ideas start with good coffee, delicious food, and the right people around the table. Join us for a cozy holiday brunch with other local women in tech and beyond to connect, swap stories, and enjoy energizing conversation before the end-of-year rush. 🎄 After brunch, a few of us will wander Granville Island for a festive shopping stroll and check a few gifts off our list. Bring your appetite; we handle the merry vibes. ⚠️ This event is reserved for women+ in tech and beyond. Limited to 20 guests. If you RSVP, we are counting on you, as another woman in tech might miss her chance. 🌹 The Thread RSVP Code By registering, you commit to honoring your word and showing up in person. We put a lot of care into planning every Thread event. Last-minute cancellations or no-shows impact hosts, venue partners, and the quality of our gatherings. If you cannot attend, please cancel at least 48 hours in advance so another person can take your spot. We track no-shows to protect the quality of the experience. Thank you for helping us raise the standard of in-person meetups. 📸 Photography & Video Photos and videos may be taken during Thread events. By attending, you consent to their use across The Thread’s social media, website, and channels. If you prefer not to appear in event photos or videos, please let the host, photographer, or volunteers know and avoid joining group photos. About The Thread Vancouver The Thread is a grassroots, volunteer-led initiative connecting international women+ across Greater Vancouver’s tech and startup scene through in-person gatherings, practical upskilling, shared opportunities, and leadership pathways. We value real-life connection, generosity, and honoring our word. Upcoming Thread Events See you in 2027! Stay Connected The Thread | Women+Tech Vancouver Join The Thread | Become a Partner | Support Us | Follow Us on LinkedIn ✨ Want more gatherings like this? Subscribe to the Thread Luma calendar: https://lu.ma/threadwomentech",
+   "description": "Some of the best ideas start with good coffee, delicious food, and the right people around the table. Join us for a cozy holiday brunch with other local women in tech and beyond to connect, swap stories, and enjoy energizing conversation before the end-of-year rush. 🎄 After brunch, a few of us will wander Granville Island for a festive shopping stroll and check a few gifts off our list. Bring your appetite; we handle the merry vibes. ⚠️ This event is reserved for women+ in tech and beyond. Limited to 25 guests. If you RSVP, we are counting on you, as another woman in tech might miss her chance. 🌹 The Thread RSVP Code By registering, you commit to honoring your word and showing up in person. We put a lot of care into planning every Thread event. Last-minute cancellations or no-shows impact hosts, venue partners, and the quality of our gatherings. If you cannot attend, please cancel at least 48 hours in advance so another person can take your spot. We track no-shows to protect the quality of the experience. Thank you for helping us raise the standard of in-person meetups. 📸 Photography & Video Photos and videos may be taken during Thread events. By attending, you consent to their use across The Thread’s social media, website, and channels. If you prefer not to appear in event photos or videos, please let the host, photographer, or volunteers know and avoid joining group photos. About The Thread Vancouver The Thread is a grassroots, volunteer-led initiative connecting international women+ across Greater Vancouver’s tech and startup scene through in-person gatherings, practical upskilling, shared opportunities, and leadership pathways. We value real-life connection, generosity, and honoring our word. Upcoming Thread Events See you in 2027! Stay Connected The Thread | Women+Tech Vancouver Join The Thread | Become a Partner | Support Us | Follow Us on LinkedIn ✨ Want more gatherings like this? Subscribe to the Thread Luma calendar: https://lu.ma/threadwomentech",
    "url": "https://luma.com/c8cg58hi",
    "source": "luma-tech",
    "first_seen": "2026-11-20T14:41-07:00",
    "summary": "Some of the best ideas start with good coffee, delicious food, and the right people around the table. Join us for a cozy holiday brunch with…"
+  },
+  {
+   "id": "f69c2963c73a",
+   "title": "Build Day III",
+   "start": "2026-12-13T11:00-07:00",
+   "end": "2026-12-13T17:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Build Day III Ordinary people building extraordinary shit. We're getting together again this Sunday at UBC to build, experiment, share ideas and work on things we genuinely care about. Bring whatever you're working on. A startup, a side project, some weird hardware experiment or an idea that's been sitting in your notes for months. No formal agenda. Just a room full of curious, ambitious people doing their thing and helping each other along the way. Come for an hour or hang out all day. Sunday, December 13 11 AM – 5 PM UBC Sauder School of Business See you Sunday :)",
+   "url": "https://luma.com/a5jurf9m",
+   "source": "luma-tech",
+   "first_seen": "2026-12-10T23:59-07:00",
+   "summary": "Build Day III Ordinary people building extraordinary shit. We're getting together again this Sunday at UBC to build, experiment, share ideas…"
   },
   {
    "id": "24e67a6c02db",
@@ -3386,6 +3401,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-12-07T20:23-07:00",
    "summary": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspi…"
+  },
+  {
+   "id": "82cd2946a603",
+   "title": "The Elevated Circle: New Year Edition",
+   "start": "2027-01-03T15:00-07:00",
+   "end": "2027-01-03T20:00-07:00",
+   "venue": "4442 Prospect Rd, North Vancouver, BC V7N 3L7, Canada",
+   "city": "North Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Date: Sunday, January 3rd, 3pm into the evening A curated, invite-only afternoon for Vancouver founders, investors, tech people and cool people to kick off 2027 together. The first weekend of the year, at my place in North Vancouver. Come for the afternoon and stay into the evening. IT IS A RESOLUTION PARTY Everyone writes their plans for 2027 on a card and pins it to the board. Business goals, personal goals, the trip you keep talking about, the company you want to start. Big or small, it all goes up. Sign your card if you want a room full of ambitious people holding you to it, or leave it anonymous. Cards and markers will be there. By the end of the night, the board shows what this group is building this year. Pictures from: September October IT IS A POTLUCK Bring a dish or drinks to share. Holiday leftovers are more than welcome, and if you are doing Dry January, bring your best mocktail. Please bring something healthy/protein/veggies/sushi/fruits etc... Don't want a bunch of junk food (you can bring some.) Don't come if you are sick. HOW IT RUNS Drop in any time from 3pm, grab a card, and write your plans whenever the mood strikes. There is plenty of street parking, or you can take the SeaBus and then a short bus or rideshare up the hill. WHO IS IN THE ROOM Founders, investors, tech people, cool people, and operators. We review every RSVP to keep the room sharp and the conversations good. If you want to bring a friend or partner, just ask us first. The address goes out once you are approved.",
+   "url": "https://luma.com/w4p9kawc",
+   "source": "luma-tech",
+   "first_seen": "2026-12-10T23:59-07:00",
+   "summary": "Date: Sunday, January 3rd, 3pm into the evening A curated, invite-only afternoon for Vancouver founders, investors, tech people and cool peo…"
   },
   {
    "id": "7ae3e232d9f4",
@@ -3836,6 +3866,21 @@ window.EVENTS_DATA = {
    "source": "eventbrite-tech",
    "first_seen": "2026-11-15T12:35-07:00",
    "summary": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup"
+  },
+  {
+   "id": "1e4b5a164bdb",
+   "title": "DWebYVR Planning Meeting",
+   "start": "2027-01-18T18:00-07:00",
+   "end": "2027-01-18T19:30-07:00",
+   "venue": "Vancouver, British Columbia",
+   "city": "Vancouver, British Columbia",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Let's get 2027 started for DWebYVR! We are bringing back the regular planning meetings for the DWebYVR node. What do we want to take on? Who wants to get involved? What needs doing? The ongoing agenda and notes can be found here: https://notes.commonscomputer.com/rmBYozdlSOSWjzsTBUGVtg Thanks Z-Space for the venue!",
+   "url": "https://luma.com/uwuk0rd0",
+   "source": "luma-tech",
+   "first_seen": "2026-12-10T23:59-07:00",
+   "summary": "Let's get 2027 started for DWebYVR! We are bringing back the regular planning meetings for the DWebYVR node. What do we want to take on? Who…"
   },
   {
    "id": "a9dae53a05d8",
