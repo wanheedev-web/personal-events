@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-11T23:57-07:00",
+ "generated_at": "2026-12-12T22:31-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "productbc",
@@ -3971,6 +3971,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": ""
+  },
+  {
+   "id": "3de98324c168",
+   "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
+   "start": "2027-02-02T19:00-07:00",
+   "end": "2027-02-02T22:00-07:00",
+   "venue": "Blarney Stone, 216 Carrall St, Vancouver, BC V6B 2J1, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$12.3 usd",
+   "is_free": false,
+   "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Blarney Stone in Vancouver. Tuesday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Tuesday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Tuesday. Angels and people who work at funds come, some Tuesdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Tuesday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Tuesday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
+   "url": "https://luma.com/4x8uy56o",
+   "source": "luma-tech",
+   "first_seen": "2026-12-12T22:31-07:00",
+   "summary": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five min…"
   },
   {
    "id": "5aeab13bf652",
