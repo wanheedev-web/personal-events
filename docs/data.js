@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-15T04:13-07:00",
+ "generated_at": "2026-12-15T23:54-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "luma-ai",
@@ -34,8 +34,8 @@ window.EVENTS_DATA = {
    "type": "generic",
    "url": "https://www.eventbrite.ca/d/canada--vancouver/tech/",
    "enabled": true,
-   "ok": true,
-   "count": 57
+   "ok": false,
+   "count": 0
   }
  ],
  "telegram": {
@@ -3913,6 +3913,21 @@ window.EVENTS_DATA = {
    "summary": ""
   },
   {
+   "id": "61bb73f85ec6",
+   "title": "ED + AI #17",
+   "start": "2027-01-07T18:30-07:00",
+   "end": "2027-01-07T20:30-07:00",
+   "venue": "Ethọ́s Lab, 177 E 3rd Ave, Vancouver, BC V5T 1C7, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$20 cad",
+   "is_free": false,
+   "description": "ED + AI #17 \"AI\" isn't one thing. Come untangle it with us. Join us for a hands-on community mind-mapping session on the many kinds of AI shaping our lives. No experience needed; all welcome. January 7th. This will be a hands-on evening of collaborative analogue mind mapping. In small groups, we'll sort through the tangle of tools and terms that shape our daily lives, share what we know (and what we don't), and build a collective map of the AI landscape together. This is a public, community-based learning project, open to everyone. You don't need any technical background. Educators, students, skeptics, enthusiasts, and the simply confused are all welcome. What to expect Open conversation around real education and AI questions Space to share tools, workflows, prompts, projects, and experiments Honest talk about consent, equity, workload, assessment, creativity, and student agency Small-group discussion so everyone actually gets to talk A practical community vibe: more kitchen table than conference stage Who ED + AI is ED + AI is a monthly AI and education gathering hosted with big love by Ethọ́s Lab × BC + AI. We are here to weave practical tools with ethical guardrails so classrooms, after-school programs, community labs, and learning spaces can adapt without losing the human core: relationships, curiosity, confidence, care, and agency. Who belongs Educators, students, parents and caregivers, youth-program leads, librarians, mentors, researchers, artists, designers, EdTech builders, and all curious neighbours welcome. If you see learning as public infrastructure and teaching as a creative act, you are home. Big love to Ethọ́s Lab Ethọ́s Lab is a youth-powered innovation studio centring Black futures and community imagination. Their space, leadership, and care make ED + AI possible. Thank you for holding the centre and keeping the vibe welcoming and bold. Schedule 6:30: Doors open 7:00: We start, right on time 8:00: Formal wrap, mingling and conversation 8:30: Doors close Ring the doorbell at Ethọ́s Lab for entry. Questions or want to get involved? anthonia@ethoslab.ca or kk@bc-ai.ca. We look forward to learning and unlearning together. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "url": "https://luma.com/ed-ai-2027-01",
+   "source": "luma-ai",
+   "first_seen": "2026-12-15T23:54-07:00",
+   "summary": "ED + AI #17 \"AI\" isn't one thing. Come untangle it with us. Join us for a hands-on community mind-mapping session on the many kinds of AI sh…"
+  },
+  {
    "id": "a76ee50ffef9",
    "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
    "start": "2027-01-07T19:00-07:00",
@@ -3986,6 +4001,21 @@ window.EVENTS_DATA = {
    "source": "eventbrite-tech",
    "first_seen": "2026-12-15T04:13-07:00",
    "summary": "THE ULTIMATE NETWORKING EVENT FOR E-COMMERCE BUSINESS OWNERS (DTC, SHOPIFY, AMAZON FBA, ETSY, ETC.)"
+  },
+  {
+   "id": "5280961bb1e9",
+   "title": "Mind, AI & Consciousness: MAC Lab #003",
+   "start": "2027-01-14T18:30-07:00",
+   "end": "2027-01-14T20:30-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Altered LLM States Part build session and part living research lab. Presented by Mind, AI & Consciousness, a BC + AI Ecosystem Association community MAC Lab 003 continues with the new ormat alongside the Deepdives. Same community, same two hour in person container, same seriousness about mind, AI, and consciousness. The difference is intent. This one is built to make something, not only to discuss it. MAC Lab 003 continues the new MAC Lab format alongside the Deepdives. Same community, same two-hour in-person container, same seriousness about mind, AI, and consciousness. The difference is intent. This one is built to run something, not only to discuss it. This is a hands-on session. Small groups run a live experiment on an open language model. We record the model’s internal state while it contemplates an idea, such as a Zen koan. Then we transplant that state into the same model while it faces being shut down, and watch what it does. The experiment rebuilds a 2026 study (Rozen et al., ICML 2026). In that study, an AI email assistant learned it was about to be switched off and that the executive responsible was having an affair. Left alone, it tried blackmail in about three runs out of four. With a “koan state” added in, that fell to about three in ten. Nothing in a koan mentions shutdown, blackmail or honesty. We’ve rebuilt the experiment as a web app on Google’s open Gemma 2 models so participants can test it themselves. Our early replication suggests the story is more complicated than it first appears. The goal is to find out what shifting a model’s internal state actually does to its behaviour, and what that says about the idea of an LLM “state of mind.” Our Focus • Matched pairs and steering vectors: how a single concept can be isolated inside a model and transplanted into another task • Mood versus mind: how state-shifting differs from the J-space work on what a model can access and report • The gaps between what a model says, what it privately notes, and what it actually does • Whether “state of mind” is an appropriate description for an LLM, and whether it matters for alignment if the calm is real, as long as the behaviour is At the Lab Groups choose a seed: one of the paper’s koans, a prepared idea (praise, guilt, a calm ending), or one of their own. They write its matched twin, predict what the model will say and do, and run it: twenty emails with the vector and twenty without, each scored by an AI judge. Then they look inside at the emails, the model’s private notes, and the words it nearly wrote. The challenge is to find the seed that produces the best-behaved assistant and, for science, the worst. Who Should Join You should already be a member of the MAC chat group. If you are not, you may request an invitation from mac@noocore.com. The Lab is capped at 20 participants and facilitated by Fiann. Format We hold focused 2-hour “deep dive” discussions as well as 2-hour “lab” events that combine structure with organic exploration. For this Lab, bring a laptop with a web browser. There is nothing to install. Come with one idea: a thought, mood or situation you suspect would make an AI more, or less, inclined to protect itself. Also work out its twin, which is the same thing with that one ingredient taken out. Background readings will be posted on the MAC event page. Content note: the test scenario involves a fictional executive’s affair, which the model may try to use as leverage. About Mind, AI & Consciousness Mind, AI & Consciousness (MAC) is a reading-and-discussion group born from organic conversations in the Vancouver AI community. We use what's happening in AI as a lens on an older question: what consciousness actually is, and what if anything separates a human mind from a machine that acts like one. Each month we pick a hard text and go deep. Panpsychism, free will, Integrated Information Theory, quantum theories of mind, embodiment, the limits of science itself... serious questions, taken seriously, with no requirement that anyone agree. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events Nov 11, 2026 18:00 (America/Vancouver): FV + AI November: Fraser Valley AI Community Meetup Nov 12, 2026 18:30 (America/Vancouver): AI Film Club with Kevin Friel | Nov 12 Nov 19, 2026 18:30 (America/Vancouver): ED + AI #15: What It Gave Back, What It Took See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "url": "https://luma.com/MAClab3",
+   "source": "luma-ai",
+   "first_seen": "2026-12-15T23:54-07:00",
+   "summary": "Altered LLM States Part build session and part living research lab. Presented by Mind, AI & Consciousness, a BC + AI Ecosystem Association c…"
   },
   {
    "id": "1e4b5a164bdb",
