@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:54-07:00",
+ "generated_at": "2026-12-16T15:04-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -17,7 +17,7 @@
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "productbc",
@@ -3491,6 +3491,21 @@
    "source": "luma-ai",
    "first_seen": "2026-12-02T05:17-07:00",
    "summary": "Virtual Attendees SuiteGenius Monthly Demo Days 🏝️ 🤖 (the new new & AI) Thursday, November 26 · 12:00 – 2:00pm Time zone: America/Vancouver …"
+  },
+  {
+   "id": "1be8e16edb56",
+   "title": "AI Ethical Futures Lab #11",
+   "start": "2027-01-05T18:30-07:00",
+   "end": "2027-01-05T20:30-07:00",
+   "venue": "Parker Street Studios, 1000 Parker St, Vancouver, BC V6A 4B9, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$20 cad",
+   "is_free": false,
+   "description": "AI Ethical Futures Lab #11 AI Ethical Futures Lab is BC + AI's civic policy lab for public-interest AI. It is a monthly, laptops-open working room for people who want to move past vague ethics talk and do practical civic work together. Each session starts with a plain-language prompt, then moves into structured discussion, shared notes, small groups, and human-edited synthesis. We look at how AI affects work, creativity, privacy, education, knowledge integrity, sovereignty, environmental cost, and everyday life in BC. This is for builders, artists, educators, researchers, workers, students, policy-adjacent people, and community members living with AI's impacts. No philosophy degree or technical background is required. Bring curiosity, care, and a willingness to hold more than one truth at once. Details Date: Tuesday, January 5, 2027 Time: 6:30-8:30 PM Location: Parker Street Studios, Vancouver RSVP: https://luma.com/aefl-2027-01 What to bring A laptop if you have one. A question, example, article, policy thread, tool, or lived-experience concern. An openness to disagree respectfully and make the work useful. Outputs vary by session: reading paths, public-safe recaps, consultation notes, practical checklists, follow-up working groups, or better questions for the next room. Personal positions and unfinished strategy stay with the room unless people choose otherwise. Hosted by BC + AI Ecosystem Association at Parker Street Studios. RSVP on Luma to hold a seat. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "url": "https://luma.com/aefl-2027-01",
+   "source": "luma-ai",
+   "first_seen": "2026-12-16T15:04-07:00",
+   "summary": "AI Ethical Futures Lab #11 AI Ethical Futures Lab is BC + AI's civic policy lab for public-interest AI. It is a monthly, laptops-open workin…"
   },
   {
    "id": "ee079fe11d32",
