@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-18T11:40-07:00",
+ "generated_at": "2026-12-19T11:08-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "productbc",
@@ -3256,7 +3256,7 @@ window.EVENTS_DATA = {
    "id": "66b2a2a8e658",
    "title": "Vancouver AI Hangout December Meetup",
    "start": "2026-12-19T10:00-07:00",
-   "end": "2026-12-19T11:00-07:00",
+   "end": "2026-12-19T13:00-07:00",
    "venue": "Waves Coffee House - Howe, 900 Howe St Suite 100, Vancouver, BC V6Z 2M4, Canada",
    "city": "Vancouver, BC",
    "price_text": "Free",
@@ -3298,21 +3298,6 @@ window.EVENTS_DATA = {
    "summary": "Ready to take your bike maintenance skills to the next level? Join us for Bike Maintenance Level 2 Intermediate!"
   },
   {
-   "id": "6c3f82448121",
-   "title": "DEMO DAY | TKS VANCOUVER",
-   "start": "2026-12-20T10:00-07:00",
-   "end": "2026-12-20T13:00-07:00",
-   "venue": "And-Co Offices, 1575 W Georgia St #200, Vancouver, BC V6G 2V3, Canada",
-   "city": "Vancouver, BC",
-   "price_text": "Free",
-   "is_free": true,
-   "description": "",
-   "url": "https://luma.com/tfcjuqlu",
-   "source": "luma-tech",
-   "first_seen": "2026-11-22T13:36-07:00",
-   "summary": ""
-  },
-  {
    "id": "724c2cb54e79",
    "title": "Developer Meetup - Coding and Networking day",
    "start": "2026-12-20T10:30-07:00",
@@ -3341,21 +3326,6 @@ window.EVENTS_DATA = {
    "source": "luma-ai",
    "first_seen": "2026-12-05T14:44-07:00",
    "summary": "Build Your Own Personal AI Assistant 🗓️ Sunday, December 20 · 10:30 AM to 2:30 PM 📍 University Canada West (UCW), Vancouver House campus, cl…"
-  },
-  {
-   "id": "7d6c131a59eb",
-   "title": "DEMO DAY | TKS VANCOUVER",
-   "start": "2026-12-20T14:00-07:00",
-   "end": "2026-12-20T17:00-07:00",
-   "venue": "And-Co Offices, 1575 W Georgia St #200, Vancouver, BC V6G 2V3, Canada",
-   "city": "Vancouver, BC",
-   "price_text": "Free",
-   "is_free": true,
-   "description": "",
-   "url": "https://luma.com/e6iu6c5c",
-   "source": "luma-tech",
-   "first_seen": "2026-11-23T18:29-07:00",
-   "summary": ""
   },
   {
    "id": "025c67ba8e4c",
@@ -3898,6 +3868,21 @@ window.EVENTS_DATA = {
    "summary": "Meet Vancouver’s tech community over coffee at Deville Coffee at The Post. Free to attend; buy your own refreshments."
   },
   {
+   "id": "dc949e19eccd",
+   "title": "Vancouver Tech Community Coffee Meetup",
+   "start": "2027-01-09T09:00-07:00",
+   "end": "2027-01-09T10:00-07:00",
+   "venue": "Deville Coffee - The Post, 366 Dunsmuir St, Vancouver, BC V6B 0T5, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Dunsmuir St, Vancouver)! Finding the café: Please head to Deville Coffee – The Post at 366 Dunsmuir Street, Vancouver, on the Dunsmuir Street side of The Post. Use this café address for directions; 658 Homer Street is the address for the larger building. We’ll meet at Deville Coffee. This is a fantastic opportunity for tech enthusiasts, entrepreneurs, and innovators to come together, share ideas, and build valuable connections in a relaxed and inviting environment. Why Attend? Network with like-minded professionals Discover new career opportunities Find potential co-founders or collaborators Learn about the latest trends in Vancouver's tech scene Enjoy delicious coffee and pastries in a vibrant setting There’s no agenda—just great conversations and even better connections. Whether you’re a seasoned tech professional or new to the industry, everyone is welcome! Be sure to register to secure your spot. We look forward to seeing you there! About Careerin Tech Society: Careerin Tech Society, a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talents. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you are interested in sponsoring, volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
+   "url": "https://luma.com/VanTechCoffee2027Jan9",
+   "source": "luma-tech",
+   "first_seen": "2026-12-19T11:08-07:00",
+   "summary": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Duns…"
+  },
+  {
    "id": "a7bdf568b69c",
    "title": "Vancouver's Hottest Networking Event For Young Professionals",
    "start": "2027-01-13T00:00-07:00",
@@ -4003,6 +3988,21 @@ window.EVENTS_DATA = {
    "summary": "SUM OF FIVE | Meet Professionals In Entrepreneurship"
   },
   {
+   "id": "2cc376270d12",
+   "title": "Vancouver AI Workshop: Put AI to Work in Your Business",
+   "start": "2027-01-20T18:00-07:00",
+   "end": "2027-01-20T19:30-07:00",
+   "venue": "CBC Vancouver, 700 Hamilton St, Vancouver, BC V6B 0E9, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$20 cad",
+   "is_free": false,
+   "description": "Watch Jason set up AI across a real Vancouver business, from marketing to finance, live on stage in 90 minutes. If you can write a text message, you can do everything he shows you. This is a live workshop for business owners, whether it's just you or you have a team. It works the same for a lawyer, a dentist, a roofer or a restaurant. You'll see how to implement AI in the five parts of your business: marketing, operations, customer service, product and finance. The room holds 100 people.",
+   "url": "https://luma.com/usjv22j2",
+   "source": "luma-ai",
+   "first_seen": "2026-12-19T11:08-07:00",
+   "summary": "Watch Jason set up AI across a real Vancouver business, from marketing to finance, live on stage in 90 minutes. If you can write a text mess…"
+  },
+  {
    "id": "b77613221e55",
    "title": "RESTRICTED ~ Jan 22 Open House Party ~ FREE TICKET",
    "start": "2027-01-22T00:00-07:00",
@@ -4046,6 +4046,21 @@ window.EVENTS_DATA = {
    "source": "luma-ai",
    "first_seen": "2026-12-18T11:40-07:00",
    "summary": "AI Film Club is back at 375 Water St. It's the monthly room for filmmakers, VFX artists, editors, writers, and creative technologists to scr…"
+  },
+  {
+   "id": "4a60943e3c52",
+   "title": "Vancouver Tech Community Coffee Meetup",
+   "start": "2027-01-23T09:00-07:00",
+   "end": "2027-01-23T10:00-07:00",
+   "venue": "Deville Coffee - The Post, 366 Dunsmuir St, Vancouver, BC V6B 0T5, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Dunsmuir St, Vancouver)! Finding the café: Please head to Deville Coffee – The Post at 366 Dunsmuir Street, Vancouver, on the Dunsmuir Street side of The Post. Use this café address for directions; 658 Homer Street is the address for the larger building. We’ll meet at Deville Coffee. This is a fantastic opportunity for tech enthusiasts, entrepreneurs, and innovators to come together, share ideas, and build valuable connections in a relaxed and inviting environment. Why Attend? Network with like-minded professionals Discover new career opportunities Find potential co-founders or collaborators Learn about the latest trends in Vancouver's tech scene Enjoy delicious coffee and pastries in a vibrant setting There’s no agenda—just great conversations and even better connections. Whether you’re a seasoned tech professional or new to the industry, everyone is welcome! Be sure to register to secure your spot. We look forward to seeing you there! About Careerin Tech Society: Careerin Tech Society, a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talents. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you are interested in sponsoring, volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
+   "url": "https://luma.com/VanTechCoffee2027Jan23",
+   "source": "luma-tech",
+   "first_seen": "2026-12-19T11:08-07:00",
+   "summary": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Duns…"
   },
   {
    "id": "b62610895577",
