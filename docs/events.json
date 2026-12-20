@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:08-07:00",
+ "generated_at": "2026-12-20T11:10-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "luma-ai",
@@ -3306,7 +3306,7 @@
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspire and empower individuals in the Vancouver tech field. It's ideal for developers, but people who are interested in software development are welcome! 🌟 No skill level requirements—everyone is welcome! RSVP now and make this day a milestone in your developer journey! 10:15 - 10:30: Social HourYou can come before 10:30 Chat with members and prepare for the main activity. This is a great opportunity to meet fellow developers and make new connections. 10:30 - 12:00: LeetCode ChallengeDive into coding challenges with a focus on specific question categories such as LinkedList, Two Pointers, and so on! Share your solution with others and learn from others' solutions! 12:00 - onwards: Free TimeUse this time to chat with others, continue working on coding problems, or simply relax and unwind. The choice is yours! We would like to ask you to understand a couple of things: Bring your laptop to work on LeetCode questions Order coffee or food from the cafe because they kindly provide their place for us Don't miss out on this chance to enhance your coding skills, share knowledge, and connect with like-minded individuals. We look forward to seeing you there!",
+   "description": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspire and empower individuals in the Vancouver tech field. It's ideal for developers, but people who are interested in software development are welcome! 🌟 No skill level requirements—everyone is welcome! RSVP now and make this day a milestone in your developer journey! Please join our Discord: https://discord.gg/V3Bpmcx 10:15 - 10:30: Social HourYou can come before 10:30 Chat with members and prepare for the main activity. This is a great opportunity to meet fellow developers and make new connections. 10:30 - 12:00: LeetCode ChallengeDive into coding challenges with a focus on specific question categories such as LinkedList, Two Pointers, and so on! Share your solution with others and learn from others' solutions! 12:00 - onwards: Free TimeUse this time to chat with others, continue working on coding problems, or simply relax and unwind. The choice is yours! We would like to ask you to understand a couple of things: Bring your laptop to work on LeetCode questions Order coffee or food from the cafe because they kindly provide their place for us Don't miss out on this chance to enhance your coding skills, share knowledge, and connect with like-minded individuals. We look forward to seeing you there!",
    "url": "https://luma.com/aqd17oaz",
    "source": "luma-tech",
    "first_seen": "2026-12-07T20:23-07:00",
@@ -3416,6 +3416,21 @@
    "source": "eventbrite-tech",
    "first_seen": "2026-12-15T04:13-07:00",
    "summary": "7 DJs - ISH • ASPEN KING • AUDACITY • AZPECT • JLK • BEAR TIK • ALCHMY"
+  },
+  {
+   "id": "31e9336971e3",
+   "title": "Developer Meetup - Coding and Networking day",
+   "start": "2027-01-03T10:30-07:00",
+   "end": "2027-01-03T12:30-07:00",
+   "venue": "Waves Coffee House - Howe, 900 Howe St #100, Vancouver, BC V6Z 2M4, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspire and empower individuals in the Vancouver tech field. It's ideal for developers, but people who are interested in software development are welcome! 🌟 No skill level requirements—everyone is welcome! RSVP now and make this day a milestone in your developer journey! 10:15 - 10:30: Social HourYou can come before 10:30 Chat with members and prepare for the main activity. This is a great opportunity to meet fellow developers and make new connections. 10:30 - 12:00: LeetCode ChallengeDive into coding challenges with a focus on specific question categories such as LinkedList, Two Pointers, and so on! Share your solution with others and learn from others' solutions! 12:00 - onwards: Free TimeUse this time to chat with others, continue working on coding problems, or simply relax and unwind. The choice is yours! We would like to ask you to understand a couple of things: Bring your laptop to work on LeetCode questions Order coffee or food from the cafe because they kindly provide their place for us Don't miss out on this chance to enhance your coding skills, share knowledge, and connect with like-minded individuals. We look forward to seeing you there!",
+   "url": "https://luma.com/85sl5z2t",
+   "source": "luma-tech",
+   "first_seen": "2026-12-20T11:10-07:00",
+   "summary": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspi…"
   },
   {
    "id": "82cd2946a603",
@@ -4061,6 +4076,21 @@
    "source": "luma-tech",
    "first_seen": "2026-12-19T11:08-07:00",
    "summary": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Duns…"
+  },
+  {
+   "id": "84447220155a",
+   "title": "Vancouver AI Hangout January Meetup",
+   "start": "2027-01-23T10:00-07:00",
+   "end": "2027-01-23T11:00-07:00",
+   "venue": "Waves Coffee House - Howe, 900 Howe St Suite 100, Vancouver, BC V6Z 2M4, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "AI, Coffee and Good Conversations ☕ Join the Vancouver AI Hangout AI is changing how we work, build products, run businesses, and go about our daily lives. We started the AI Hangout to bring people together to talk about it, share what they are learning, and get to know others who are interested in the same things. Join us for a relaxed Saturday morning. No presentations, no sales pitches, and no pressure to be an expert. Just good conversations over coffee with people who are curious about AI and technology. We can talk about the tools we use, projects we are building, ways AI is changing our work, ideas we want to explore, or anything else that comes up naturally. Who should come? Everyone is welcome. Developers, founders, students, designers, professionals, business owners, AI enthusiasts, beginners, and anyone wondering what all the fuss about AI is about. You do not need to bring a project, prepare a presentation, or have a technical background. If you have something to share, great. If you just want to listen, learn, and meet people, that is equally welcome. The details 📅 Saturday, January 23, 2026 ⏰ 10:00 AM 📍 Waves Coffee, Downtown Vancouver Address: 900 Howe St, Vancouver, BC V6Z 2S9 Room: Cappuccino Room (Dedicated Meeting Room) 🎟️ Free to attend. Just grab your own coffee or something to eat if you like. I started this meetup because I believe some of the best ideas and connections happen when people get together without an agenda or expectations. Come as you are, bring your curiosity, and let's see where the conversation takes us. Everyone is welcome. Hope to see you there! Disclaimer: I want to make it clear that there is a separate event which is called BC + AI (formerly Vancouver AI). And another community also exists called Vancouver AI Meetup. All these are completely separate so please don't confuse these with our Vancouver AI Hangout group.",
+   "url": "https://luma.com/6vdjemze",
+   "source": "luma-ai",
+   "first_seen": "2026-12-20T11:10-07:00",
+   "summary": "AI, Coffee and Good Conversations ☕ Join the Vancouver AI Hangout AI is changing how we work, build products, run businesses, and go about o…"
   },
   {
    "id": "b62610895577",
