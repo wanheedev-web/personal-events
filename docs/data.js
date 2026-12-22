@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-21T14:57-07:00",
+ "generated_at": "2026-12-22T13:14-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 21
+   "count": 23
   },
   {
    "id": "luma-ai",
@@ -3958,6 +3958,21 @@ window.EVENTS_DATA = {
    "summary": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Duns…"
   },
   {
+   "id": "5ce25c3dccbb",
+   "title": "Developer Meetup - Coding and Networking day",
+   "start": "2027-01-10T10:30-07:00",
+   "end": "2027-01-10T12:30-07:00",
+   "venue": "Waves Coffee House - Howe, 900 Howe St #100, Vancouver, BC V6Z 2M4, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspire and empower individuals in the Vancouver tech field. It's ideal for developers, but people who are interested in software development are welcome! 🌟 No skill level requirements—everyone is welcome! RSVP now and make this day a milestone in your developer journey! 10:15 - 10:30: Social HourYou can come before 10:30 Chat with members and prepare for the main activity. This is a great opportunity to meet fellow developers and make new connections. 10:30 - 12:00: LeetCode ChallengeDive into coding challenges with a focus on specific question categories such as LinkedList, Two Pointers, and so on! Share your solution with others and learn from others' solutions! 12:00 - onwards: Free TimeUse this time to chat with others, continue working on coding problems, or simply relax and unwind. The choice is yours! We would like to ask you to understand a couple of things: Bring your laptop to work on LeetCode questions Order coffee or food from the cafe because they kindly provide their place for us Don't miss out on this chance to enhance your coding skills, share knowledge, and connect with like-minded individuals. We look forward to seeing you there!",
+   "url": "https://luma.com/6vy95sfn",
+   "source": "luma-tech",
+   "first_seen": "2026-12-22T13:14-07:00",
+   "summary": "Join us for an engaging and productive Developer Meetup! This event is the perfect blend of learning, connection, and fun, designed to inspi…"
+  },
+  {
    "id": "a7bdf568b69c",
    "title": "Vancouver's Hottest Networking Event For Young Professionals",
    "start": "2027-01-13T00:00-07:00",
@@ -4256,6 +4271,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-04T15:26-07:00",
    "summary": ""
+  },
+  {
+   "id": "0b0e2444384e",
+   "title": "Bites & Brilliance in Downtown | Brunch for Women in Tech",
+   "start": "2027-01-31T11:00-07:00",
+   "end": "2027-01-31T13:30-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Some of the best ideas start with a good coffee, delicious food, and the right people around the table. Join us downtown Vancouver for a relaxed brunch with other local women in tech and beyond to connect, swap stories, and enjoy great conversation. Bring your appetite; we handle the vibe. ⚠️ This event is reserved for women+ in tech and beyond. Limited to 18 guests. If you RSVP, we are counting on you, as another woman in tech might miss her chance. 🌹 The Thread RSVP Code By registering, you commit to honoring your word and showing up in person. We put a lot of care into planning every Thread event. Last-minute cancellations or no-shows impact hosts, venue partners, and the quality of our gatherings. If you cannot attend, please cancel at least 48 hours in advance so another person can take your spot. A no-show or cancellation within 24 hours means 30 days without access to future Thread events. Genuine emergencies will always be considered. Thank you for helping us raise the standard of in-person meetups. 📸 Photography & Video Photos and videos may be taken during Thread events. By attending, you consent to their use across The Thread’s social media, website, and channels. If you prefer not to appear in event photos or videos, please let the host, photographer, or volunteers know and avoid joining group photos. About The Thread Vancouver The Thread is a grassroots, volunteer-led initiative connecting international women+ across Greater Vancouver’s tech and startup scene through in-person gatherings, practical upskilling, shared opportunities, and leadership pathways. We value real-life connection, generosity, and honoring our word. Upcoming Thread Events Rhythm & Radiance | Chakras Dance for Women in Tech - https://luma.com/event/evt-UCWBUtUtfQjGO4p Bites & Brilliance | Celebration Brunch for Women in Tech - https://luma.com/event/evt-UHSnEUcoKW6eHrN Stay Connected The Thread | Women+Tech Vancouver Join The Thread | Become a Partner | Support Us | Follow Us on LinkedIn ✨ Want more gatherings like this? Subscribe to the Thread Luma calendar: https://lu.ma/threadwomentech",
+   "url": "https://luma.com/dfpo5xv8",
+   "source": "luma-tech",
+   "first_seen": "2026-12-22T13:14-07:00",
+   "summary": "Some of the best ideas start with a good coffee, delicious food, and the right people around the table. Join us downtown Vancouver for a rel…"
   },
   {
    "id": "8902500b9ff1",
