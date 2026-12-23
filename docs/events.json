@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:14-07:00",
+ "generated_at": "2026-12-23T12:47-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "productbc",
@@ -4056,11 +4056,26 @@
    "city": "Vancouver, BC",
    "price_text": "$22.4 cad",
    "is_free": false,
-   "description": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where local tech companies will share what they’re building, how they hire, and any confirmed openings. This exclusive networking event brings together hiring managers, recruiters, and founders from Vancouver's vibrant tech ecosystem. Unlike traditional job fairs, this event offers a more intimate and conversational atmosphere where meaningful connections can be made. Event Highlights Company Spotlights: Selected companies will present brief overviews of their mission, products, workplace culture, and any confirmed openings Networking Sessions: Connect directly with hiring decision-makers in a relaxed environment Q&A Opportunities: Get your questions answered about potential employers, team dynamics, and any specific roles they share Who Should Attend This event is perfect for software developers, data scientists, UX/UI designers, product managers, DevOps, Business Analyst, Sales, Marketing, Customer Success, and other tech professionals who are: Actively seeking new career opportunities Interested in learning about Vancouver's growing tech companies Looking to expand their professional network within the local tech community Event Details Thursday, January 14, 2027, 5:30–8:30 p.m. Vancouver time Convergence, Suite 1500, 777 Hornby Street, Vancouver, BC 5:30–6:00 p.m. Arrival and networking 6:00–6:15 p.m. Welcome and introductions 6:15–8:00 p.m. Company conversations, spotlights and Q&A 8:00–8:30 p.m. Networking Speakers and participating companies will be announced as they’re confirmed. Book your ticket See the ticket options for availability. About Careerin Tech Society Careerin Tech Society is a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talent. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you’re interested in sponsoring or volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
+   "description": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where local tech companies will share what they’re building, how they hire, and any confirmed openings. This exclusive networking event brings together hiring managers, recruiters, and founders from Vancouver's vibrant tech ecosystem. Unlike traditional job fairs, this event offers a more intimate and conversational atmosphere where meaningful connections can be made. Event Highlights Company Spotlights: Selected companies will present brief overviews of their mission, products, workplace culture, and any confirmed openings Networking Sessions: Connect directly with hiring decision-makers in a relaxed environment Q&A Opportunities: Get your questions answered about potential employers, team dynamics, and any specific roles they share Who Should Attend This event is perfect for software developers, data scientists, UX/UI designers, product managers, DevOps, Business Analyst, Sales, Marketing, Customer Success, and other tech professionals who are: Actively seeking new career opportunities Interested in learning about Vancouver's growing tech companies Looking to expand their professional network within the local tech community Event Details Thursday, January 14, 2027, 5:30–8:30 p.m. Vancouver time Convergence, Suite 1500, 777 Hornby Street, Vancouver, BC 5:30–6:00 p.m. Arrival and networking 6:00–6:15 p.m. Welcome and introductions 6:15–8:00 p.m. Company conversations, spotlights and Q&A 8:00–8:30 p.m. Networking Speaker Shiner Yang Director of Product Management, Mastercard Identity Additional speakers and participating companies will be announced as they’re confirmed. Book your ticket See the ticket options for availability. About Careerin Tech Society Careerin Tech Society is a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talent. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you’re interested in sponsoring or volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
    "url": "https://luma.com/VancouverTech2027Jan14",
    "source": "luma-tech",
    "first_seen": "2026-12-21T14:57-07:00",
    "summary": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where lo…"
+  },
+  {
+   "id": "50bd067d0f55",
+   "title": "Women in Tech × ADITI at AetherHaus: Winter Recharge & Connect",
+   "start": "2027-01-14T17:30-07:00",
+   "end": "2027-01-14T19:00-07:00",
+   "venue": "AetherHaus, 1768 Davie St, Vancouver, BC V6G 1W2, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$40 cad",
+   "is_free": false,
+   "description": "As Vancouver settles into its darker, rainier months and the world continues moving at the speed of AI, we're bringing together technology, wellness and human connection for an evening designed to recharge both mind and body. Join us at AetherHaus, Vancouver's European-inspired sauna and cold plunge studio, for an intimate, women-only evening of inspiring conversations, meaningful connections and well-deserved self-care. The Future of Women's Health We'll kick off the evening with Bal Uppal, CEO of ADITI, who will take us into the fascinating world of AI-powered digital twins and explore how emerging technologies could transform the way we understand our bodies. From genetic blueprints and personal health histories to gut health, nutrient bioavailability, menopause and fertility, discover how AI is opening up possibilities for more personalised, proactive and empowered healthcare for women. Switch Off, Unwind & Recharge It's then time to step away from technology and immerse yourself in a curated wellness experience, including: Guided sauna rituals Gua sha lymphatic drainage Rejuvenating face masks Invigorating cold plunges Meaningful connections with like-minded women To round off the evening, our wonderful sponsor, Body Energy Club, will be providing delicious, nourishing smoothies to help you refuel and refresh after your wellness session. Event Details 📅 Thursday 14th January 2027 🕕 5:30–7:00 PM 📍 AetherHaus, 1768 Davie St, Vancouver 🎟️ Exclusive women-only experience, limited to 33 guests An evening for women to prioritise themselves, connect with one another and start the new year feeling refreshed, inspired and empowered. Come as you are. Leave recharged. ✨",
+   "url": "https://luma.com/dhjt5yf5",
+   "source": "luma-ai",
+   "first_seen": "2026-12-23T12:47-07:00",
+   "summary": "As Vancouver settles into its darker, rainier months and the world continues moving at the speed of AI, we're bringing together technology, …"
   },
   {
    "id": "705d0a0b2da5",
@@ -4363,6 +4378,21 @@
    "summary": "🍻 Bits in Bio Presents, Brewery Creek Social in Vancouver 🧬 This is the kickoff for the Bits in Bio Vancouver chapter. It's for everyone in …"
   },
   {
+   "id": "e55fb80ba828",
+   "title": "Meet the Author: 5,000 Days with Matt Carolan",
+   "start": "2027-02-06T12:00-07:00",
+   "end": "2027-02-06T17:00-07:00",
+   "venue": "Indigo, 1033 Robson St, Vancouver, BC V6E 1A9, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Come meet Matt, hear more about the ideas behind the book, and get your copy personally signed by the author. Join us at Indigo Robson in downtown Vancouver for an evening with author Matt Carolan, celebrating his book, 5,000 Days: Cloud, AI, Culture, History and Future. Technology is changing faster than ever, but how do people, organizations, and entire industries keep up? In 5,000 Days, Matt explores the stories, decisions, successes, and mistakes behind decades of technological disruption, looking beyond the technology itself to examine its impact on people, workplace culture, and the future. Whether you're a technology professional, entrepreneur, business leader, or simply curious about what's next, this is a great opportunity to connect with like-minded people, exchange perspectives, and expand your network. What to expect: Meet Matt Carolan and hear about the story behind 5,000 Days. Get your copy of the book signed personally by Matt. Connect and network with Vancouver's technology, business, and entrepreneurial community. Share ideas and conversations about technology, innovation, culture, and the future. Location: Indigo Robson, Vancouver, BC Come for the book, stay for the conversations. We look forward to seeing you there!",
+   "url": "https://luma.com/cloud-tmj1",
+   "source": "luma-tech",
+   "first_seen": "2026-12-23T12:47-07:00",
+   "summary": "Come meet Matt, hear more about the ideas behind the book, and get your copy personally signed by the author. Join us at Indigo Robson in do…"
+  },
+  {
    "id": "7ef8090625bc",
    "title": "Tech Days Vol. 3",
    "start": "2027-02-08T13:00-07:00",
@@ -4376,6 +4406,21 @@
    "source": "luma-tech",
    "first_seen": "2026-12-04T14:50-07:00",
    "summary": "Vancouver Tech Days returns February 8-9, 2027. Speakers: Amin Yazdani, CEO, Craver (powers 2,500+ restaurants and $180M+ in revenue generat…"
+  },
+  {
+   "id": "d7e78b3f0099",
+   "title": "YC Roast Night",
+   "start": "2027-02-08T17:00-07:00",
+   "end": "2027-02-08T19:00-07:00",
+   "venue": "Vancouver, BC",
+   "city": "Vancouver, BC",
+   "price_text": "$10 cad",
+   "is_free": false,
+   "description": "YC Spring Batch applications are coming up in February... Are you ready?? Join our judges: Alexander Dungate from OnDeck AI — He went through Y Combinator in Summer 2025 (YC S25). OnDeck AI builds a vision AI platform that lets organizations analyze any video footage to detect objects, behaviors, and events without training a custom model. Shardul Bansal from ORO AI — He went through Y Combinator in Fall 2026 (YC F26). ORO AI builds high-fidelity simulations of real businesses so AI models can learn to make decisions and run autonomous operations safely. The YC interview process is infamous for being a rapid-fire sprint and one of the most nerve-wracking 10 minutes of your life. We’ve brought together a panel of YC alum to go behind the scenes of their journeys, share their raw experiences, and talk about whether they actually recommend going through the program. Bonus: If you are currently prepping your own application, you can sign up to pitch live. You'll get 1 minute to give an elevator pitch and get unfiltered feedback from our judges (3-5 min). 🗓️ The Agenda 5:00 PM – 5:20 PM | Fireside Chat: The Reality of YC 5:20 PM – 6:00 PM | Live Pitch & Feedback 🎤 Want to Pitch Live? Slots are limited. If you want to put your startup in the hot seat and pitch live, make sure to indicate your interest in the registration form below.",
+   "url": "https://luma.com/xb0k95lm",
+   "source": "luma-tech",
+   "first_seen": "2026-12-23T12:47-07:00",
+   "summary": "YC Spring Batch applications are coming up in February... Are you ready?? Join our judges: Alexander Dungate from OnDeck AI — He went throug…"
   },
   {
    "id": "66ae7f62df89",
