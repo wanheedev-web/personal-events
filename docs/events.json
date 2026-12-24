@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:47-07:00",
+ "generated_at": "2026-12-24T12:48-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "id": "productbc",
@@ -34,14 +34,29 @@
    "type": "generic",
    "url": "https://www.eventbrite.ca/d/canada--vancouver/tech/",
    "enabled": true,
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 50
   }
  ],
  "telegram": {
   "state": "ok"
  },
  "events": [
+  {
+   "id": "a80a270b3847",
+   "title": "Ethereum Vancouver Meetup",
+   "start": "2026-02-26T18:00-08:00",
+   "end": "2027-02-04T21:00-07:00",
+   "venue": "DCTRL, 436 West Pender Street, Vancouver, BC V6B 1T5",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Join us every Thursday at DCTRL for the Ethereum Vancouver Meetup. All are welcome!",
+   "url": "https://www.eventbrite.com/e/ethereum-vancouver-meetup-tickets-1983928119411",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Join us every Thursday at DCTRL for the Ethereum Vancouver Meetup. All are welcome!"
+  },
   {
    "id": "37688f9a75e2",
    "title": "VANTEC November 2026 Pitch Event",
@@ -3358,6 +3373,21 @@
    "summary": "Build Day — Holiday Edition For the nerds who are still building over the holidays. We're getting together this Wednesday for one more Build…"
   },
   {
+   "id": "b87610c4c8f4",
+   "title": "Ethereum Vancouver Meetup",
+   "start": "2026-12-24T00:00-07:00",
+   "end": "2026-12-24T00:00-07:00",
+   "venue": "DCTRL, 436 West Pender Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Join us every Thursday at DCTRL for the Ethereum Vancouver Meetup. All are welcome!",
+   "url": "https://www.eventbrite.com/e/ethereum-vancouver-meetup-tickets-1983928376179",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Join us every Thursday at DCTRL for the Ethereum Vancouver Meetup. All are welcome!"
+  },
+  {
    "id": "dc7ae43f6e48",
    "title": "Developer Meetup - Coding and Networking day",
    "start": "2026-12-27T10:30-07:00",
@@ -3401,21 +3431,6 @@
    "source": "luma-ai",
    "first_seen": "2026-12-11T23:57-07:00",
    "summary": "Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governa…"
-  },
-  {
-   "id": "264490d271fe",
-   "title": "PLUR New Year's Eve 2027",
-   "start": "2026-12-31T00:00-07:00",
-   "end": "2027-01-01T00:00-07:00",
-   "venue": "The Penthouse Nightclub, 1019 Seymour Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "Hosted by ScottyHotty - Vancouver's Ultimate NYE Celebration at The Penthouse Nightclub",
-   "url": "https://www.eventbrite.ca/e/plur-new-years-eve-2027-tickets-2004525658204",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-15T04:13-07:00",
-   "summary": "Hosted by ScottyHotty - Vancouver's Ultimate NYE Celebration at The Penthouse Nightclub"
   },
   {
    "id": "93a6c10bc540",
@@ -3508,19 +3523,19 @@
    "summary": "AI Ethical Futures Lab #11 AI Ethical Futures Lab is BC + AI's civic policy lab for public-interest AI. It is a monthly, laptops-open workin…"
   },
   {
-   "id": "ca5e378c0212",
-   "title": "Non-Profits and Business Networking | Elevating Your Potential - Vancouver",
+   "id": "1260fa5258dd",
+   "title": "Tech Networking Event In Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "The Portside Pub, 7 Alexander Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Non-Profits and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
-   "url": "https://www.eventbrite.com/e/non-profits-and-business-networking-elevating-your-potential-vancouver-tickets-2002896536457",
+   "description": "VANCOUVER TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
+   "url": "https://www.eventbrite.com/e/tech-networking-event-in-vancouver-tickets-2004729087667",
    "source": "eventbrite-tech",
-   "first_seen": "2026-11-05T19:29-07:00",
-   "summary": "Strive welcomes you to 'Non-Profits and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
+   "first_seen": "2026-11-15T12:35-07:00",
+   "summary": "VANCOUVER TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
   },
   {
    "id": "ee079fe11d32",
@@ -3553,34 +3568,34 @@
    "summary": "SUM OF FIVE | Meet Established Professionals In Tech & Finance"
   },
   {
-   "id": "6d368677649c",
-   "title": "Healthcare and Business Networking | Elevating Your Potential - Vancouver",
+   "id": "16b03f229072",
+   "title": "Multi-Vertical Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
    "venue": "Blarney Stone, 216 Carrall Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
-   "url": "https://www.eventbrite.com/e/healthcare-and-business-networking-elevating-your-potential-vancouver-tickets-2002896554511",
+   "description": "Strive welcomes you to 'Multi-Vertical Business Networking', an event for tenured and newcomers at Blarney Stone! 19+. Limited Tickets.",
+   "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-vancouver-tickets-2002896537460",
    "source": "eventbrite-tech",
-   "first_seen": "2026-11-05T19:29-07:00",
-   "summary": "Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Strive welcomes you to 'Multi-Vertical Business Networking', an event for tenured and newcomers at Blarney Stone! 19+. Limited Tickets."
   },
   {
-   "id": "130fdcbe3b19",
-   "title": "Fashion and Business Networking | Elevating Your Potential - Vancouver",
+   "id": "ca5e378c0212",
+   "title": "Non-Profits and Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
    "venue": "Blarney Stone, 216 Carrall Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Fashion and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets",
-   "url": "https://www.eventbrite.com/e/fashion-and-business-networking-elevating-your-potential-vancouver-tickets-2002896552505",
+   "description": "Strive welcomes you to 'Non-Profits and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
+   "url": "https://www.eventbrite.com/e/non-profits-and-business-networking-elevating-your-potential-vancouver-tickets-2002896536457",
    "source": "eventbrite-tech",
-   "first_seen": "2026-12-07T20:23-07:00",
-   "summary": "Strive welcomes you to 'Fashion and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets"
+   "first_seen": "2026-11-05T19:29-07:00",
+   "summary": "Strive welcomes you to 'Non-Profits and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
   },
   {
    "id": "759466d848be",
@@ -3598,34 +3613,94 @@
    "summary": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
   },
   {
-   "id": "789a528b67a7",
-   "title": "Law and Business Networking | Elevating Your Potential - Vancouver",
+   "id": "f90a73aa0a08",
+   "title": "General Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
    "venue": "Blarney Stone, 216 Carrall Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Law and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
-   "url": "https://www.eventbrite.com/e/law-and-business-networking-elevating-your-potential-vancouver-tickets-2002896532445",
+   "description": "Strive welcomes you to 'General Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
+   "url": "https://www.eventbrite.com/e/general-business-networking-elevating-your-potential-vancouver-tickets-2002896557520",
    "source": "eventbrite-tech",
-   "first_seen": "2026-11-05T19:29-07:00",
-   "summary": "Strive welcomes you to 'Law and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Strive welcomes you to 'General Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
   },
   {
-   "id": "ad7579f0d3f8",
-   "title": "Music and Business Networking | Elevating Your Potential - Vancouver",
+   "id": "ccb55c0b8282",
+   "title": "Real Estate and Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
    "venue": "Blarney Stone, 216 Carrall Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Music and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
-   "url": "https://www.eventbrite.com/e/music-and-business-networking-elevating-your-potential-vancouver-tickets-2002896549496",
+   "description": "Strive welcomes you to 'RE and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
+   "url": "https://www.eventbrite.com/e/real-estate-and-business-networking-elevating-your-potential-vancouver-tickets-2002896546487",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-17T11:52-07:00",
+   "summary": "Strive welcomes you to 'RE and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
+  },
+  {
+   "id": "fe697fa053c4",
+   "title": "Politics and Business Networking | Multi-Industry Event - Vancouver",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "Blarney Stone, 216 Carrall Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Strive welcomes you to 'Politics and Business Networking', an event for tenured and newcomers at Blarney Stone! 19+. Limited Tickets.",
+   "url": "https://www.eventbrite.com/e/politics-and-business-networking-multi-industry-event-vancouver-tickets-2002896529436",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Strive welcomes you to 'Politics and Business Networking', an event for tenured and newcomers at Blarney Stone! 19+. Limited Tickets."
+  },
+  {
+   "id": "130fdcbe3b19",
+   "title": "Fashion and Business Networking | Elevating Your Potential - Vancouver",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "Blarney Stone, 216 Carrall Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Strive welcomes you to 'Fashion and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets",
+   "url": "https://www.eventbrite.com/e/fashion-and-business-networking-elevating-your-potential-vancouver-tickets-2002896552505",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-07T20:23-07:00",
+   "summary": "Strive welcomes you to 'Fashion and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets"
+  },
+  {
+   "id": "6d368677649c",
+   "title": "Healthcare and Business Networking | Elevating Your Potential - Vancouver",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "Blarney Stone, 216 Carrall Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
+   "url": "https://www.eventbrite.com/e/healthcare-and-business-networking-elevating-your-potential-vancouver-tickets-2002896554511",
    "source": "eventbrite-tech",
    "first_seen": "2026-11-05T19:29-07:00",
-   "summary": "Strive welcomes you to 'Music and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
+   "summary": "Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
+  },
+  {
+   "id": "df87a5dc0378",
+   "title": "Hospitality and Business Networking | Elevating Your Potential - Vancouver",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "Blarney Stone, 216 Carrall Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Strive welcomes you to 'Hospitality and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
+   "url": "https://www.eventbrite.com/e/hospitality-and-business-networking-elevating-your-potential-vancouver-tickets-2002896542475",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Strive welcomes you to 'Hospitality and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
   },
   {
    "id": "045413d963ef",
@@ -3643,19 +3718,49 @@
    "summary": "Strive welcomes you to 'Media and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
   },
   {
-   "id": "fc9ab300ed5b",
-   "title": "Acting, Production Business Networking|Elevating Your Potential - Vancouver",
+   "id": "571accbbad93",
+   "title": "Vancouver Fashion & Beauty Industry Networking Event",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "The Portside Pub, 7 Alexander Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
+   "url": "https://www.eventbrite.com/e/vancouver-fashion-beauty-industry-networking-event-tickets-2004730585146",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-07T20:23-07:00",
+   "summary": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
+  },
+  {
+   "id": "9cb5312c43b0",
+   "title": "Finance Networking Event in Vancouver",
+   "start": "2027-01-06T00:00-07:00",
+   "end": "2027-01-06T00:00-07:00",
+   "venue": "The Portside Pub, 7 Alexander Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "A fun networking event for those in the finance industry looking to expand their connections.",
+   "url": "https://www.eventbrite.com/e/finance-networking-event-in-vancouver-tickets-2004726617278",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "A fun networking event for those in the finance industry looking to expand their connections."
+  },
+  {
+   "id": "789a528b67a7",
+   "title": "Law and Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
    "end": "2027-01-06T00:00-07:00",
    "venue": "Blarney Stone, 216 Carrall Street",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Strive welcomes you to 'Acting, Production and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
-   "url": "https://www.eventbrite.com/e/acting-production-business-networkingelevating-your-potential-vancouver-tickets-2002896540469",
+   "description": "Strive welcomes you to 'Law and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
+   "url": "https://www.eventbrite.com/e/law-and-business-networking-elevating-your-potential-vancouver-tickets-2002896532445",
    "source": "eventbrite-tech",
    "first_seen": "2026-11-05T19:29-07:00",
-   "summary": "Strive welcomes you to 'Acting, Production and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
+   "summary": "Strive welcomes you to 'Law and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
   },
   {
    "id": "aad3032bef0e",
@@ -3673,21 +3778,6 @@
    "summary": "Strive welcomes you to 'Finance and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets"
   },
   {
-   "id": "571accbbad93",
-   "title": "Vancouver Fashion & Beauty Industry Networking Event",
-   "start": "2027-01-06T00:00-07:00",
-   "end": "2027-01-06T00:00-07:00",
-   "venue": "The Portside Pub, 7 Alexander Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
-   "url": "https://www.eventbrite.com/e/vancouver-fashion-beauty-industry-networking-event-tickets-2004730585146",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-07T20:23-07:00",
-   "summary": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
-  },
-  {
    "id": "0d3d6a43877e",
    "title": "Blockchain and Business Networking | Elevating Your Potential - Vancouver",
    "start": "2027-01-06T00:00-07:00",
@@ -3701,36 +3791,6 @@
    "source": "eventbrite-tech",
    "first_seen": "2026-11-05T19:29-07:00",
    "summary": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+."
-  },
-  {
-   "id": "1260fa5258dd",
-   "title": "Tech Networking Event In Vancouver",
-   "start": "2027-01-06T00:00-07:00",
-   "end": "2027-01-06T00:00-07:00",
-   "venue": "The Portside Pub, 7 Alexander Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "VANCOUVER TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
-   "url": "https://www.eventbrite.com/e/tech-networking-event-in-vancouver-tickets-2004729087667",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-11-15T12:35-07:00",
-   "summary": "VANCOUVER TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
-  },
-  {
-   "id": "ccb55c0b8282",
-   "title": "Real Estate and Business Networking | Elevating Your Potential - Vancouver",
-   "start": "2027-01-06T00:00-07:00",
-   "end": "2027-01-06T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "Strive welcomes you to 'RE and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets.",
-   "url": "https://www.eventbrite.com/e/real-estate-and-business-networking-elevating-your-potential-vancouver-tickets-2002896546487",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-17T11:52-07:00",
-   "summary": "Strive welcomes you to 'RE and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+. Limited Tickets."
   },
   {
    "id": "0cda2953b492",
@@ -3763,19 +3823,19 @@
    "summary": "As we step into 2027, let’s take a moment to appreciate how far we’ve come and start the year on a high note. Perhaps you’re navigating a ca…"
   },
   {
-   "id": "fe3913c82f4d",
-   "title": "Vancouver Fashion & Beauty Industry Networking Event",
-   "start": "2027-01-06T19:00-07:00",
-   "end": "2027-02-03T21:00-07:00",
-   "venue": "The Portside Pub, 7 Alexander Street, Vancouver, BC V6A 1E9",
-   "city": "Vancouver",
-   "price_text": "$18.34 USD",
-   "is_free": false,
-   "description": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
-   "url": "https://www.eventbrite.com/e/vancouver-fashion-beauty-industry-networking-event-tickets-2004730366492",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-07T20:23-07:00",
-   "summary": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
+   "id": "f7f574a99d32",
+   "title": "New Year. New Ideas. New Things to Build. 🚀",
+   "start": "2027-01-06T18:30-07:00",
+   "end": "2027-01-06T21:30-07:00",
+   "venue": "The Beaumont Studios, 316 W 5th Ave, Vancouver, BC V5Y 1J5, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "New Year. New Ideas. New Things to Build. 🚀 What are you building that you’d love to show a room full of curious people? Join AI Builders Guild Vancouver for our first demo night of 2027. Five local builders will take the stage to show what they’re making, walk us through a part of their project, and share what they’ve learned along the way. Expect a mix of AI-powered apps, startup ideas, games, and experiments that don’t fit neatly into any category. Five demos. Five minutes each. Three audience questions per demo. The format leaves room for the questions that make a demo interesting. What got you started? What surprised you once you built it? What are you trying to figure out next? Come see what people in Vancouver are working on, get ideas for your own projects, and meet other builders you can keep talking with after the demos. Want to demo? Three spots are open. Two builders are already on the lineup. We’re looking for three more people with something they can show in five minutes. A playable prototype, a tool you built for yourself, a first version of a startup idea, or a small experiment with an interesting result can all make a great demo. Message the organizer with a few lines about what you’re building and what you’d show the room. If you’re still figuring out where the project is going, tell us what you’ve tried so far. You’re welcome to come watch and ask questions, whether you’re an experienced builder or looking for an idea to start with. Wednesday, January 6, 2027 · 6:30–9:30 p.m. The Beaumont Studios — Main Hall 316 West 5th Avenue, Vancouver, BC V5Y 1J5",
+   "url": "https://luma.com/82qnwqob",
+   "source": "luma-ai",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "New Year. New Ideas. New Things to Build. 🚀 What are you building that you’d love to show a room full of curious people? Join AI Builders Gu…"
   },
   {
    "id": "17d810d23efe",
@@ -3793,11 +3853,41 @@
    "summary": "VANCOUVER TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
   },
   {
+   "id": "fe3913c82f4d",
+   "title": "Vancouver Fashion & Beauty Industry Networking Event",
+   "start": "2027-01-06T19:00-07:00",
+   "end": "2027-02-03T21:00-07:00",
+   "venue": "The Portside Pub, 7 Alexander Street, Vancouver, BC V6A 1E9",
+   "city": "Vancouver",
+   "price_text": "$18.34 USD",
+   "is_free": false,
+   "description": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door",
+   "url": "https://www.eventbrite.com/e/vancouver-fashion-beauty-industry-networking-event-tickets-2004730366492",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-07T20:23-07:00",
+   "summary": "VANCOUVER FASHION & BEAUTY INDUSTRY NETWORKING EVENT: You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
+  },
+  {
+   "id": "f90ccf90e838",
+   "title": "Finance Networking Event in Vancouver",
+   "start": "2027-01-06T19:00-07:00",
+   "end": "2027-02-03T21:00-07:00",
+   "venue": "The Portside Pub, 7 Alexander Street, Vancouver, BC V6A 1E9",
+   "city": "Vancouver",
+   "price_text": "$18.34 USD",
+   "is_free": false,
+   "description": "A fun networking event for those in the finance industry looking to expand their connections.",
+   "url": "https://www.eventbrite.com/e/finance-networking-event-in-vancouver-tickets-2004726602233",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "A fun networking event for those in the finance industry looking to expand their connections."
+  },
+  {
    "id": "903c5739df5d",
    "title": "Startup Tech & AI Networking in Vancouver",
    "start": "2027-01-07T00:00-07:00",
    "end": "2027-01-07T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "Container Brewing, 1216 Franklin St",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
@@ -3812,7 +3902,7 @@
    "title": "AI & Tech Networking Event in Vancouver by Ascent Valley",
    "start": "2027-01-07T00:00-07:00",
    "end": "2027-01-07T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "Container Brewing, 1216 Franklin St",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
@@ -3823,11 +3913,26 @@
    "summary": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Vancouver"
   },
   {
+   "id": "3981784def3a",
+   "title": "Startup Networking Vancouver: Founders, Investors & Talent Mixer",
+   "start": "2027-01-07T00:00-07:00",
+   "end": "2027-01-07T00:00-07:00",
+   "venue": "Container Brewing, 1216 Franklin St",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup",
+   "url": "https://www.eventbrite.com/e/startup-networking-vancouver-founders-investors-talent-mixer-tickets-2004829865095",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-11-15T12:35-07:00",
+   "summary": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup"
+  },
+  {
    "id": "007bb93d29a7",
    "title": "Investor Connect: Pitch & Deal Flow Night | Vancouver",
    "start": "2027-01-07T00:00-07:00",
    "end": "2027-01-07T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "Container Brewing, 1216 Franklin St",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
@@ -3838,19 +3943,19 @@
    "summary": "Meet startups, investors, and access ongoing deal flow with weekly intros and early opportunities. Free for approved investors."
   },
   {
-   "id": "3981784def3a",
-   "title": "Startup Networking Vancouver: Founders, Investors & Talent Mixer",
+   "id": "feedf4771ab5",
+   "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
    "start": "2027-01-07T00:00-07:00",
    "end": "2027-01-07T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "Container Brewing, 1216 Franklin St",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
-   "description": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup",
-   "url": "https://www.eventbrite.com/e/startup-networking-vancouver-founders-investors-talent-mixer-tickets-2004829865095",
+   "description": "Five founders pitch, five minutes each, then the room opens. Startup, tech and founder events in Vancouver, Thursdays at 7:00 PM.",
+   "url": "https://www.eventbrite.com/e/startup-pitch-events-vancouver-5-founders-on-stage-tickets-2004828919266",
    "source": "eventbrite-tech",
-   "first_seen": "2026-11-15T12:35-07:00",
-   "summary": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup"
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Five founders pitch, five minutes each, then the room opens. Startup, tech and founder events in Vancouver, Thursdays at 7:00 PM."
   },
   {
    "id": "43e78def2d7b",
@@ -3902,11 +4007,11 @@
    "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
    "start": "2027-01-07T19:00-07:00",
    "end": "2027-01-07T22:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall St, Vancouver, BC V6B 2J1, Canada",
+   "venue": "Container Brewing Ltd., 1216 Franklin St, Vancouver, BC V6A 1K1, Canada",
    "city": "Vancouver, BC",
    "price_text": "$12.3 usd",
    "is_free": false,
-   "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Blarney Stone in Vancouver. Thursday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Thursday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Thursday. Angels and people who work at funds come, some Thursdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Thursday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Thursday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
+   "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Container Brewing in Vancouver. Thursday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Thursday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Thursday. Angels and people who work at funds come, some Thursdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Thursday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Thursday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
    "url": "https://luma.com/ex36stha",
    "source": "luma-tech",
    "first_seen": "2026-12-02T05:17-07:00",
@@ -3926,21 +4031,6 @@
    "source": "eventbrite-tech",
    "first_seen": "2026-11-15T12:35-07:00",
    "summary": "Vancouver Startup Networking Event: Meet Founders, Investors, and Talent - Build or Scale Your Startup"
-  },
-  {
-   "id": "f4a7105fffbd",
-   "title": "Vancouver Tech Community Coffee Meetup",
-   "start": "2027-01-09T00:00-07:00",
-   "end": "2027-01-09T00:00-07:00",
-   "venue": "Deville Coffee-The Post, 366 Dunsmuir Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "Meet Vancouver’s tech community over coffee at Deville Coffee at The Post. Free to attend; buy your own refreshments.",
-   "url": "https://www.eventbrite.ca/e/vancouver-tech-community-coffee-meetup-tickets-2007041905367",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-17T11:52-07:00",
-   "summary": "Meet Vancouver’s tech community over coffee at Deville Coffee at The Post. Free to attend; buy your own refreshments."
   },
   {
    "id": "dc949e19eccd",
@@ -4054,7 +4144,7 @@
    "end": "2027-01-14T20:30-07:00",
    "venue": "Convergence, 777 Hornby St #1500, Vancouver, BC V6Z 1S4, Canada",
    "city": "Vancouver, BC",
-   "price_text": "$22.4 cad",
+   "price_text": "$28 cad",
    "is_free": false,
    "description": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where local tech companies will share what they’re building, how they hire, and any confirmed openings. This exclusive networking event brings together hiring managers, recruiters, and founders from Vancouver's vibrant tech ecosystem. Unlike traditional job fairs, this event offers a more intimate and conversational atmosphere where meaningful connections can be made. Event Highlights Company Spotlights: Selected companies will present brief overviews of their mission, products, workplace culture, and any confirmed openings Networking Sessions: Connect directly with hiring decision-makers in a relaxed environment Q&A Opportunities: Get your questions answered about potential employers, team dynamics, and any specific roles they share Who Should Attend This event is perfect for software developers, data scientists, UX/UI designers, product managers, DevOps, Business Analyst, Sales, Marketing, Customer Success, and other tech professionals who are: Actively seeking new career opportunities Interested in learning about Vancouver's growing tech companies Looking to expand their professional network within the local tech community Event Details Thursday, January 14, 2027, 5:30–8:30 p.m. Vancouver time Convergence, Suite 1500, 777 Hornby Street, Vancouver, BC 5:30–6:00 p.m. Arrival and networking 6:00–6:15 p.m. Welcome and introductions 6:15–8:00 p.m. Company conversations, spotlights and Q&A 8:00–8:30 p.m. Networking Speaker Shiner Yang Director of Product Management, Mastercard Identity Additional speakers and participating companies will be announced as they’re confirmed. Book your ticket See the ticket options for availability. About Careerin Tech Society Careerin Tech Society is a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talent. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you’re interested in sponsoring or volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
    "url": "https://luma.com/VancouverTech2027Jan14",
@@ -4108,6 +4198,21 @@
    "summary": "Meet the North Shore tech community at Tesla West Vancouver at Park Royal. Free to attend."
   },
   {
+   "id": "3d94a01982b6",
+   "title": "A.I. Regulation Letter Writing Party",
+   "start": "2027-01-16T15:00-07:00",
+   "end": "2027-01-16T17:00-07:00",
+   "venue": "Good Co. Granville, 965 Granville St, Vancouver, BC V6Z 1L3, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "A.I. Regulation Letter Writing Party! Your voice matters, let's take action together!! AI technology is advancing at an unprecedented pace, and governments need to act now to ensure it is safe and stays within human control. Join us for a community letter-writing party to call on our elected representatives to take meaningful action on AI safety and regulation! Everyone is welcome and absolutely no experience needed! We'll provide: Pens, paper, and letter-writing templates (if you prefer to send an email that is great too!) Information about AI safety and why regulation matters Friendly guidance and support to help you write your letter A chance to connect with like-minded people in your community Whether you're deeply concerned about AI or just beginning to learn about it, this is a space to come together, ask questions, and make your voice heard. Every day it seems like we're bombarded by more bad news from the AI space. Contrary to what a handful of tech bros would have us believe, none of the dystopian scenarios they're outlining are an inevitability. We don't have to accept the frightening future they are guiding us towards. We are citizens, we have agency, and together we are powerful! Hosted by Families for Safe AI, a local Vancouver grassroots group started by a couple of concerned moms (Elizabeth Sabine & Shyla Young). We work in partnership with Pause AI Canada, part of an international citizens group calling for a pause on AI development until safeguards are in place. Bring your family (chosen family too!), bring a friend (or several please!), or just bring yourself. We can't wait to meet you! Our goal is to send 500 letters to policy makers - help us make it happen! IG: @familiesforsafeai Want to get in touch? Email familiesforsafeai@proton.me www.familiesforsafeai.com www.pauseai.ca",
+   "url": "https://luma.com/isgbn6c9",
+   "source": "luma-ai",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "A.I. Regulation Letter Writing Party! Your voice matters, let's take action together!! AI technology is advancing at an unprecedented pace, …"
+  },
+  {
    "id": "1e4b5a164bdb",
    "title": "DWebYVR Planning Meeting",
    "start": "2027-01-18T18:00-07:00",
@@ -4123,21 +4228,6 @@
    "summary": "Let's get 2027 started for DWebYVR! We are bringing back the regular planning meetings for the DWebYVR node. What do we want to take on? Who…"
   },
   {
-   "id": "d2ee1bc916d0",
-   "title": "Vancouver Entrepreneur Networking Event",
-   "start": "2027-01-20T00:00-07:00",
-   "end": "2027-01-20T00:00-07:00",
-   "venue": "Karma Lounge, 1161 West Georgia Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "SUM OF FIVE | Meet Professionals In Entrepreneurship",
-   "url": "https://www.eventbrite.ca/e/vancouver-entrepreneur-networking-event-tickets-2006726005502",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-17T11:52-07:00",
-   "summary": "SUM OF FIVE | Meet Professionals In Entrepreneurship"
-  },
-  {
    "id": "2cc376270d12",
    "title": "Vancouver AI Workshop: Put AI to Work in Your Business",
    "start": "2027-01-20T18:00-07:00",
@@ -4151,21 +4241,6 @@
    "source": "luma-ai",
    "first_seen": "2026-12-19T11:08-07:00",
    "summary": "Watch Jason set up AI across a real Vancouver business, from marketing to finance, live on stage in 90 minutes. If you can write a text mess…"
-  },
-  {
-   "id": "b77613221e55",
-   "title": "RESTRICTED ~ Jan 22 Open House Party ~ FREE TICKET",
-   "start": "2027-01-22T00:00-07:00",
-   "end": "2027-01-23T00:00-07:00",
-   "venue": "The Astoria, 769 East Hastings Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "8+ DJs, music, dancing & more at Restricted Entertainment's once a year Customer Appreciation Party! Limited capacity --> come early!",
-   "url": "https://www.eventbrite.ca/e/restricted-jan-22-open-house-party-free-ticket-tickets-2005821715747",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-15T04:13-07:00",
-   "summary": "8+ DJs, music, dancing & more at Restricted Entertainment's once a year Customer Appreciation Party! Limited capacity --> come early!"
   },
   {
    "id": "a9dae53a05d8",
@@ -4228,21 +4303,6 @@
    "summary": "AI, Coffee and Good Conversations ☕ Join the Vancouver AI Hangout AI is changing how we work, build products, run businesses, and go about o…"
   },
   {
-   "id": "b62610895577",
-   "title": "WomenHack - Vancouver - Employer Ticket - January 26, 2027",
-   "start": "2027-01-26T00:00-07:00",
-   "end": "2027-01-26T00:00-07:00",
-   "venue": "Vancouver, Job Fair",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "WomenHack - Vancouver - Employer Ticket - January 26, 2027",
-   "url": "https://www.eventbrite.com/e/womenhack-vancouver-employer-ticket-january-26-2027-tickets-2005983913886",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-07T20:23-07:00",
-   "summary": "WomenHack - Vancouver - Employer Ticket - January 26, 2027"
-  },
-  {
    "id": "95cbfd93442b",
    "title": "Indigenous Tech Conference 2027",
    "start": "2027-01-26T09:00-07:00",
@@ -4288,6 +4348,21 @@
    "summary": ""
   },
   {
+   "id": "c111afa100fa",
+   "title": "Black Kids Code (Girls) Vancouver - Artificial Intelligence Unleashed",
+   "start": "2027-01-30T00:00-07:00",
+   "end": "2027-01-30T00:00-07:00",
+   "venue": "399 W Georgia St, 399 West Georgia Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "Join us for an exciting workshop designed just for girls aged 8-17. Whether they’re brand new to coding or eager to level up their skills.",
+   "url": "https://www.eventbrite.ca/e/black-kids-code-girls-vancouver-artificial-intelligence-unleashed-tickets-2007171423760",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "Join us for an exciting workshop designed just for girls aged 8-17. Whether they’re brand new to coding or eager to level up their skills."
+  },
+  {
    "id": "0b0e2444384e",
    "title": "Bites & Brilliance in Downtown | Brunch for Women in Tech",
    "start": "2027-01-31T11:00-07:00",
@@ -4307,7 +4382,7 @@
    "title": "Startup & Business Networking in Vancouver",
    "start": "2027-02-02T00:00-07:00",
    "end": "2027-02-02T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
+   "venue": "Container Brewing, 1216 Franklin St",
    "city": "Vancouver",
    "price_text": "정보 없음",
    "is_free": false,
@@ -4318,30 +4393,15 @@
    "summary": "Vancouver startup & business networking: connect with founders, investors & entrepreneurs. Build partnerships and scale your business."
   },
   {
-   "id": "0d2a396ca7d4",
-   "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
-   "start": "2027-02-02T00:00-07:00",
-   "end": "2027-02-02T00:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "Five founders pitch, five minutes each, then the room opens. Startup, tech and founder events in Vancouver, Tuesdays at 7:00 PM.",
-   "url": "https://www.eventbrite.com/e/startup-pitch-events-vancouver-5-founders-on-stage-tickets-2006230117287",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-15T04:13-07:00",
-   "summary": "Five founders pitch, five minutes each, then the room opens. Startup, tech and founder events in Vancouver, Tuesdays at 7:00 PM."
-  },
-  {
    "id": "3de98324c168",
    "title": "Startup Pitch Events Vancouver: 5 Founders on Stage",
    "start": "2027-02-02T19:00-07:00",
    "end": "2027-02-02T22:00-07:00",
-   "venue": "Blarney Stone, 216 Carrall St, Vancouver, BC V6B 2J1, Canada",
+   "venue": "Container Brewing Ltd., 1216 Franklin St, Vancouver, BC V6A 1K1, Canada",
    "city": "Vancouver, BC",
    "price_text": "$12.3 usd",
    "is_free": false,
-   "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Blarney Stone in Vancouver. Tuesday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Tuesday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Tuesday. Angels and people who work at funds come, some Tuesdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Tuesday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Tuesday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
+   "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Container Brewing in Vancouver. Tuesday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Tuesday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Tuesday. Angels and people who work at funds come, some Tuesdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Tuesday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Tuesday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
    "url": "https://luma.com/4x8uy56o",
    "source": "luma-tech",
    "first_seen": "2026-12-12T22:31-07:00",
@@ -4438,6 +4498,21 @@
    "summary": "Design Jam, Design Hackathon"
   },
   {
+   "id": "cbf0f9da8fba",
+   "title": "WomenHack - Vancouver - Employer Ticket - February 16, 2027",
+   "start": "2027-02-16T00:00-07:00",
+   "end": "2027-02-16T00:00-07:00",
+   "venue": "Vancouver, Job Fair",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "WomenHack - Vancouver - Employer Ticket - February 16, 2027",
+   "url": "https://www.eventbrite.com/e/womenhack-vancouver-employer-ticket-february-16-2027-tickets-2004493545153",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-24T12:48-07:00",
+   "summary": "WomenHack - Vancouver - Employer Ticket - February 16, 2027"
+  },
+  {
    "id": "8b561d37c4b9",
    "title": "Agentic AI Summit 2027",
    "start": "2027-02-17T00:00-07:00",
@@ -4498,21 +4573,6 @@
    "summary": "Join us for the first AWS Quick User Group Meetup in Vancouver! Whether you're evaluating AWS Quick, already using it, or looking to bring a…"
   },
   {
-   "id": "666ae9c805fd",
-   "title": "[ Sub-Culture ]",
-   "start": "2027-02-27T00:00-07:00",
-   "end": "2027-02-28T00:00-07:00",
-   "venue": "Canada Line - SkyTrain, Canada Line - SkyTrain",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "The Underground Hard Dance Experience We are proud to kick off another year of massive, high-energy nights with Hard Dance Events! Join us",
-   "url": "https://www.eventbrite.com/e/sub-culture-tickets-2006048798959",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-15T04:13-07:00",
-   "summary": "The Underground Hard Dance Experience We are proud to kick off another year of massive, high-energy nights with Hard Dance Events! Join us"
-  },
-  {
    "id": "950d591da6cd",
    "title": "Vancouver Women in Tech Regatta 2027",
    "start": "2027-03-03T00:00-07:00",
@@ -4526,21 +4586,6 @@
    "source": "eventbrite-tech",
    "first_seen": "2026-12-17T11:52-07:00",
    "summary": "March 3 to 4, 2027 · Our 10th Vancouver Regatta · TWO DAYS · TWO TRACKS · INFINITE CONNECTIONS"
-  },
-  {
-   "id": "9fafb5a40a15",
-   "title": "AI Engineering Summit Vancouver",
-   "start": "2027-03-04T00:00-07:00",
-   "end": "2027-03-04T00:00-07:00",
-   "venue": "Holiday Inn & Suites Vancouver Downtown, 1110 Howe Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "One day, one stage in Vancouver: engineers who ship AI to production share real systems, real failures and zero vendor pitches.",
-   "url": "https://www.eventbrite.com/e/ai-engineering-summit-vancouver-tickets-1995176376250",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-07T20:23-07:00",
-   "summary": "One day, one stage in Vancouver: engineers who ship AI to production share real systems, real failures and zero vendor pitches."
   },
   {
    "id": "8eac3bdd8e36",
@@ -4573,6 +4618,21 @@
    "summary": "Teach your tech, put it in people's hands and meet the people you want to hire. #womenintech #outgeekwomen"
   },
   {
+   "id": "9fafb5a40a15",
+   "title": "AI Engineering Summit Vancouver",
+   "start": "2027-03-04T00:00-07:00",
+   "end": "2027-03-04T00:00-07:00",
+   "venue": "Holiday Inn & Suites Vancouver Downtown, 1110 Howe Street",
+   "city": "Vancouver",
+   "price_text": "정보 없음",
+   "is_free": false,
+   "description": "One day, one stage in Vancouver: engineers who ship AI to production share real systems, real failures and zero vendor pitches.",
+   "url": "https://www.eventbrite.com/e/ai-engineering-summit-vancouver-tickets-1995176376250",
+   "source": "eventbrite-tech",
+   "first_seen": "2026-12-07T20:23-07:00",
+   "summary": "One day, one stage in Vancouver: engineers who ship AI to production share real systems, real failures and zero vendor pitches."
+  },
+  {
    "id": "06daf1be6ee5",
    "title": "Notion x YouCode 2027",
    "start": "2027-03-06T10:00-07:00",
@@ -4601,36 +4661,6 @@
    "source": "eventbrite-tech",
    "first_seen": "2026-12-07T20:23-07:00",
    "summary": "The Agentic AI Summit brings together the people and organizations building and deploying this next generation of artificial intelligence."
-  },
-  {
-   "id": "22d4ee5e26f7",
-   "title": "AIIC 2027: International AI Innovation Conference, Vancouver",
-   "start": "2027-04-01T00:00-07:00",
-   "end": "2027-04-02T00:00-07:00",
-   "venue": "UBC Robson Square, 800 Robson Street",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "Two days of keynotes, research and industry sessions on responsible AI in business, education and society. In person and online.",
-   "url": "https://www.eventbrite.com/e/aiic-2027-international-ai-innovation-conference-vancouver-tickets-2006621344458",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-15T04:13-07:00",
-   "summary": "Two days of keynotes, research and industry sessions on responsible AI in business, education and society. In person and online."
-  },
-  {
-   "id": "37a4c93295f7",
-   "title": "16th GLOBAL CONFERENCE On Health, Disability, and Growth Wellness 2027",
-   "start": "2027-04-03T00:00-07:00",
-   "end": "2027-04-04T00:00-07:00",
-   "venue": "University of British Columbia, 5961 Student Union Blvd,",
-   "city": "Vancouver",
-   "price_text": "정보 없음",
-   "is_free": false,
-   "description": "An in-person global conference on health, disability, and growth wellness.",
-   "url": "https://www.eventbrite.ca/e/16th-global-conference-on-health-disability-and-growth-wellness-2027-tickets-2006882869687",
-   "source": "eventbrite-tech",
-   "first_seen": "2026-12-17T11:52-07:00",
-   "summary": "An in-person global conference on health, disability, and growth wellness."
   },
   {
    "id": "55938398c98e",
