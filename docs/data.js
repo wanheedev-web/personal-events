@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-24T12:48-07:00",
+ "generated_at": "2026-12-25T12:35-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "luma-ai",
@@ -34,8 +34,8 @@ window.EVENTS_DATA = {
    "type": "generic",
    "url": "https://www.eventbrite.ca/d/canada--vancouver/tech/",
    "enabled": true,
-   "ok": true,
-   "count": 50
+   "ok": false,
+   "count": 0
   }
  ],
  "telegram": {
@@ -4009,7 +4009,7 @@ window.EVENTS_DATA = {
    "end": "2027-01-07T22:00-07:00",
    "venue": "Container Brewing Ltd., 1216 Franklin St, Vancouver, BC V6A 1K1, Canada",
    "city": "Vancouver, BC",
-   "price_text": "$12.3 usd",
+   "price_text": "$17.5 usd",
    "is_free": false,
    "description": "You've been running the idea past AI. AI has never once told you it wouldn't work. Tonight you get a room that will. Five founders, five minutes each, Container Brewing in Vancouver. Thursday. Three reasons people come back: You get a table, not a lap of the room. You pick a topic the room voted on and stay there for the hour, instead of wandering with a drink looking for a gap in somebody else's conversation. You get a stage short enough to be honest. Five minutes each, no slides read out loud, then the room asks questions. The questions are the good part. You get the hour after. The stage ends, nobody's performing any more, and the floor stays open. That's the hour people actually remember. Your ticket is also a login: Most events end when you walk out. This one hands you a link: your profile, who else is coming before you get there, a group chat for this specific Thursday, and a recap afterwards of who you actually met. Then you land in the Vancouver space and stay there. That's where the second conversation happens, the one you meant to have before the room got loud. Free with your ticket, on the web or in Telegram: ascentvalley.com/community Is this your room? Yes, if you're building something, anywhere from the first line of code to Series A. Or you run a function at a company that's scaling, write the code, do the hiring, or you're still deciding whether to start. Probably not, if what you're picturing is a room full of investors. How that actually works is further down, and it's better than the picture. Want the stage? Apply at Five founders an evening, and we answer everybody, including the people we don't pick. Applying is free, but you do need a ticket, because we check the order number. Never pitched before? Five minutes is short enough that it's over before the nerves have finished arriving. What we don't promise, and what we do instead We don't promise an investor will be in the room on any given Thursday. Angels and people who work at funds come, some Thursdays several of them, and we won't tell you in advance who's coming, because we don't know. We don't run a judging panel, hand out a prize, or keep a leaderboard. Here's what doesn't depend on who walks in that night. Your application to the stage becomes your profile in our startup directory, and a person reads it, not a scoring script. Once you're verified, that profile sits in front of the funds and angels in our network, and they ask for the introduction themselves when your company matches what they're actually looking for. You choose whether you're in the weekly digest and you can leave it any time. We never sell your details, we don't take equity, we don't take a cut of your round, and we don't give investment advice. Which means the room on Thursday isn't the whole opportunity. It's the part you can see: ascentvalley.com/pitch Why it's worth a Thursday Watching somebody explain their company in five minutes teaches you more about explaining yours than another evening alone with the deck. You'll hear the question you've been quietly avoiding get asked out loud to somebody else, and you get to watch how they handle it. That skill travels. It works on a first date, in a performance review, and at the dinner where somebody asks what you do and you've got twenty seconds before their eyes move on. So bring the friend who keeps saying they have an idea. Five minutes on that stage is the shortest distance between having an idea and finding out what a room full of strangers thinks of it.",
    "url": "https://luma.com/ex36stha",
@@ -4046,6 +4046,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-12-19T11:08-07:00",
    "summary": "Join us for the biweekly Vancouver Tech Community Coffee Meetup on Saturdays from 9:00 AM to 10:00 AM at Deville Coffee - The Post (366 Duns…"
+  },
+  {
+   "id": "6c9b712b5e94",
+   "title": "White-Hat Security Community - Monthly Coffee Chat (#23) - Topic TBD",
+   "start": "2027-01-09T12:00-07:00",
+   "end": "2027-01-09T14:00-07:00",
+   "venue": "Deville Coffee - The Post, 366 Dunsmuir St, Vancouver, BC V6B 0T5, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is TBD, check back soon! This is an informal and welcoming coffee chat where cyber security professionals from all backgrounds can connect, share experiences, and build lasting relationships in a relaxed atmosphere. Whether you're just starting your journey in cyber security, transitioning from another field, or you're a seasoned expert, this event is designed for anyone passionate about the world of digital security. ☁️🔒 Grab your favorite drink - whether it’s coffee, tea, matcha, or juice - and dive into meaningful conversations about industry trends, career insights, personal stories, and the challenges and opportunities shaping the cyber security landscape. This is a safe, supportive space for learning, sharing, and connecting, no matter your experience, background, or role. Our goal is to foster a diverse, inclusive community where everyone feels valued, heard, and supported. Whether you’re seeking advice on breaking into the industry, eager to share best practices, or simply looking to connect with like-minded individuals, this is the perfect place for you. Come for the conversation, stay for the connections! ☕🔐 Who should attend: Cyber security and data privacy enthusiasts and professionals of all experience levels 👩‍💻👨‍💻 Those interested in expanding their network or learning from others 🌱💬 Anyone passionate about making the digital world safer! 🛡️ Professionals and enthusiasts in related areas including but not limited to secure software development, risk management, data governance, compliance, networking, intelligence, security software/hardware engineering, business continuity, cyber and privacy law, fraud prevention, or cyber insurance. 🔍 Who should not attend: Anyone intending to aggressively pitch themselves for jobs or promote products/services 🚫 Individuals who are not respectful of their peers 👎 Black hat hackers, of course! 👾 We look forward to seeing you there! 👀 For those that are new to the cyber security space or to the geographic area, I would also like to highlight a few other excellent cyber security communities that have been serving the Metro Vancouver region for years (to name some of my favorites): ISACA Vancouver Chapter (https://lu.ma/ISACA) VanCitySec (https://luma.com/vancitysec) DC604 (https://luma.com/dc604) OWASP Vancouver Chapter (https://www.eventbrite.com/o/120870731626) Women in CyberSecurity (WiCyS) Western Canada Affiliate (https://www.linkedin.com/company/wicys-western-canada-affiliate/) ISC2 Vancouver Chapter (https://infosecbc.org/category/events/) DMZ604 (https://luma.com/calendar/cal-nmALoHASvmHmUaO) White Hat Cyber Crew (BCIT Student Club) (https://discord.com/invite/p4kFWtGUrD) Cyber Warriors (NYIT Student Club) (https://www.instagram.com/nyit_cyberwarriors/)",
+   "url": "https://luma.com/5mme1kuq",
+   "source": "luma-tech",
+   "first_seen": "2026-12-25T12:35-07:00",
+   "summary": "Join us for a coffee chat hosted by the White-Hat Security Community. The anchoring topic for this month's event is TBD, check back soon! Th…"
   },
   {
    "id": "5ce25c3dccbb",
