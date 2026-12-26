@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-25T12:35-07:00",
+ "generated_at": "2026-12-26T11:39-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "luma-ai",
@@ -4511,6 +4511,21 @@ window.EVENTS_DATA = {
    "source": "eventbrite-tech",
    "first_seen": "2026-12-07T20:23-07:00",
    "summary": "Design Jam, Design Hackathon"
+  },
+  {
+   "id": "798374175a37",
+   "title": "Bench to Bedside: Advancing Ultrasound Imaging Through Academic-Industry Collaboration",
+   "start": "2027-02-14T13:00-07:00",
+   "end": "2027-02-14T17:00-07:00",
+   "venue": "Vancouver Convention Centre, 1055 Canada Pl, Vancouver, BC V6C 0C3, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Western Canada is home to one of the strongest ultrasound ecosystems in the world. For the first time, Western MedTech is bringing it together in an event dedicated entirely to ultrasound innovation, in partnership with SPIE Medical Imaging as it returns to Vancouver. Join us for an afternoon connecting founders with the researchers, clinicians and industry leaders moving ultrasound from the lab bench to the patient's bedside. Agenda 1:00 PM | Welcome Hasnaa Fatehi, PhD, Executive Director, Western MedTech, and Dr. Liangzhong (Shawn) Xiang, Chair, SPIE Ultrasonic Imaging and Tomography Conference 1:15 PM | Keynote: The history of ultrasound development in Western Canada Prof. Robert Rohling, Director, Institute for Computing, Information and Cognitive Systems (ICICS), UBC 1:40 PM | Product Development Stories Julio Lobo (Sonic Incytes), Eveline Pasman (Tenomix) and Kris Dickie (Clarius) Moderated by Gaurav Manchanda, formerly MassChallenge 2:20 PM | A Physician's View Dr. Ali Abdalvand, Emergency Physician and Clinical Associate Professor, UBC and SFU 2:35 PM | Innovation Showcase and Networking Live demos from mHealth360, PhaseLab Dynamics and SoundDose 3:10 PM | Where Research Meets Market Dr. Hani Eskandari (Sonus Microsystems), Dr. Ilker Hacihaliloglu (PONS Technologies) and Dr. Gil Herrnstadt (CranioView) Moderated by Louis-Alexandre Fournier, CDL Vancouver 3:50 PM | Innovation Showcase and Networking 4:25 PM | De-Risking Innovation: The Business Perspective Solveig Johannessen (Dova Health), Jason Robertson (Nimbus Synergies) and Hasnaa Fatehi, PhD (QaraLogic) Moderated by Jesse Coleman, Digital Supercluster 5:00 PM | Closing How to attend This workshop takes place at SPIE Medical Imaging 2027. Once your registration is approved, we'll send you the steps to access the session. Open to MedTech founders only. Registrations are reviewed, and seats are limited. Sponsored by Western MedTech, SPIE, the international society for optics and photonics, and QARALOGIC.",
+   "url": "https://luma.com/p9yxhchz",
+   "source": "luma-tech",
+   "first_seen": "2026-12-26T11:39-07:00",
+   "summary": "Western Canada is home to one of the strongest ultrasound ecosystems in the world. For the first time, Western MedTech is bringing it togeth…"
   },
   {
    "id": "cbf0f9da8fba",
