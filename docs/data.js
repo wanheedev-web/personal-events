@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-27T11:43-07:00",
+ "generated_at": "2026-12-28T16:40-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "productbc",
@@ -3846,7 +3846,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, British Columbia",
    "price_text": "$35 cad",
    "is_free": false,
-   "description": "As we step into 2027, let’s take a moment to appreciate how far we’ve come and start the year on a high note. Perhaps you’re navigating a career transition, exploring a new business idea, facing a difficult decision, or feeling stuck. Imagine what could happen if you had the collective genius of a group of women working in your corner and cheering you on. Join Asmâa Methqal, founder of The Thread and creatrix of Fire & Flow Leadership™, for an interactive leadership workshop and live coaching experience inspired by the transformational work she facilitates in her private masterminds. Together, we will tap into our feminine wisdom to gain fresh insights, open doors for one another, and receive personalized support from women in our community. Let’s give 2027 a chance to surprise us! 🪄 ⚠️ This event is open to women+ in tech and beyond. Limited to 14 participants. RSVP to save your seat! 💜 If cost is a barrier, sponsored tickets may be available. Please reach out privately to Asmâa, Founder of The Thread, through “Contact the Host.” About the Facilitator: Asmâa Methqal Asmâa is a 3x founder, global executive leadership advisor and business strategist with 25+ years of experience across four continents. Beyond leading The Thread, she is sought out by founders, executives and organizations to strengthen their businesses, sharpen their strategy and expand their reach and influence. Her work has advanced economic empowerment from intimate circles to the United Nations and elevated thousands of women into masterful leaders. 🌹 The Thread RSVP Code By registering, you commit to honoring your word and showing up in person. We put a lot of care into planning every Thread event. Last-minute cancellations or no-shows impact hosts, venue partners, and the quality of our gatherings. If you cannot attend, please cancel at least 48 hours in advance so another person can take your spot. A no-show or cancellation within 24 hours means 30 days without access to future Thread events. Genuine emergencies will always be considered. Thank you for helping us raise the standard of in-person meetups. 📸 Photography & Video Photos and videos may be taken during Thread events. By attending, you consent to their use across The Thread’s social media, website, and channels. If you prefer not to appear in event photos or videos, please let the host, photographer, or volunteers know and avoid joining group photos. Our Venue Host: Cornerstone College Founded in 1980, Cornerstone Community College is a student-centered institution delivering high-quality education in Vancouver and Calgary. Serving students from around the world, Cornerstone offers diverse programs that support academic goals and career advancement across business, technology, and related fields. About The Thread Vancouver The Thread is a grassroots, volunteer-led initiative connecting international women+ across Greater Vancouver’s tech and startup scene through in-person gatherings, practical upskilling, shared opportunities, and leadership pathways. We value real-life connection, generosity, and honoring our word. Upcoming Thread Events Cheers & Chats | Women in Tech Social Hour - https://luma.com/event/evt-ExZ1mjSpvNL0HVN Bites & Brilliance in Downtown | Brunch for Women in Tech - https://luma.com/event/evt-59yOjxCnuZUFEcD Rhythm & Radiance | Chakras Dance for Women in Tech - https://luma.com/event/evt-UCWBUtUtfQjGO4p Bites & Brilliance | Celebration Brunch for Women in Tech - https://luma.com/event/evt-UHSnEUcoKW6eHrN Stay Connected: The Thread | Women+Tech Vancouver Join The Thread | Become a Partner | Support Us | Follow Us on LinkedIn ✨ Want more gatherings like this? Subscribe to the Thread Luma calendar: https://lu.ma/threadwomentech",
+   "description": "As we step into 2027, let’s take a moment to appreciate how far we’ve come and start the year on a high note. Perhaps you’re navigating a career transition, exploring a new business idea, facing a difficult decision, or feeling stuck. Imagine what could happen if you had the collective genius of a group of women working in your corner and cheering you on. Join Asmâa Methqal, founder of The Thread and creatrix of Fire & Flow Leadership™, for an interactive leadership workshop and live coaching experience inspired by the transformational work she facilitates in her private masterminds. Together, we will tap into our feminine wisdom to gain fresh insights, open doors for one another, and receive personalized support from women in our community. Let’s give 2027 a chance to surprise us! 🪄 ⚠️ This event is open to women+ in tech and beyond. Limited to 12 participants. RSVP to save your seat! 💜 If cost is a barrier, sponsored tickets may be available. Please reach out privately to Asmâa, Founder of The Thread, through “Contact the Host.” About the Facilitator: Asmâa Methqal Asmâa is a 3x founder, global executive leadership advisor and business strategist with 25+ years of experience across four continents. Beyond leading The Thread, she is sought out by founders, executives and organizations to strengthen their businesses, sharpen their strategy and expand their reach and influence. Her work has advanced economic empowerment from intimate circles to the United Nations and elevated thousands of women into masterful leaders. 🗓️ Minimum Attendance & Event Postponement To ensure the quality of our group learning experiences, workshops and facilitated sessions require a minimum of 10 confirmed participants. If this minimum is not reached 72 hours before the event, the event will be postponed, and tickets will automatically transfer to the rescheduled date. Participants may attend the rescheduled workshop, transfer their ticket to another paid event within the same pricing tier during the same calendar year, or transfer their ticket to another eligible participant. 📸 Photography & Video Photos and videos may be taken during Thread events. By attending, you consent to their use across The Thread’s social media, website, and channels. If you prefer not to appear in event photos or videos, please let the host, photographer, or volunteers know and avoid joining group photos. Our Venue Host: Cornerstone College Founded in 1980, Cornerstone Community College is a student-centered institution delivering high-quality education in Vancouver and Calgary. Serving students from around the world, Cornerstone offers diverse programs that support academic goals and career advancement across business, technology, and related fields. About The Thread Vancouver The Thread is a grassroots, volunteer-led initiative connecting international women+ across Greater Vancouver’s tech and startup scene through in-person gatherings, practical upskilling, shared opportunities, and leadership pathways. We value real-life connection, generosity, and honoring our word. Upcoming Thread Events Cheers & Chats | Women in Tech Social Hour - https://luma.com/event/evt-ExZ1mjSpvNL0HVN Bites & Brilliance in Downtown | Brunch for Women in Tech - https://luma.com/event/evt-59yOjxCnuZUFEcD Rhythm & Radiance | Chakras Dance for Women in Tech - https://luma.com/event/evt-UCWBUtUtfQjGO4p Bites & Brilliance | Celebration Brunch for Women in Tech - https://luma.com/event/evt-UHSnEUcoKW6eHrN Stay Connected: The Thread | Women+Tech Vancouver Join The Thread | Become a Partner | Support Us | Follow Us on LinkedIn ✨ Want more gatherings like this? Subscribe to the Thread Luma calendar: https://lu.ma/threadwomentech",
    "url": "https://luma.com/phyfp3a0",
    "source": "luma-tech",
    "first_seen": "2026-12-21T14:57-07:00",
@@ -4273,6 +4273,21 @@ window.EVENTS_DATA = {
    "summary": "Let's get 2027 started for DWebYVR! We are bringing back the regular planning meetings for the DWebYVR node. What do we want to take on? Who…"
   },
   {
+   "id": "4442acf800e4",
+   "title": "Microconf Vancouver #6 SaaS Founder Local Meet-up",
+   "start": "2027-01-20T17:00-07:00",
+   "end": "2027-01-20T19:00-07:00",
+   "venue": "Vancouver, British Columbia",
+   "city": "Vancouver, British Columbia",
+   "price_text": "$5 cad",
+   "is_free": false,
+   "description": "Join us at Microconf Vancouver #5 for an evening dedicated to (mostly) bootstrapped B2B SaaS founders! Whether you're at the helm of a company with a seven-figure ARR or just scribbling down the first notes of your idea, this is your chance to connect with fellow founders in a relaxed and supportive setting. Hosted by Thibault, founder @ Colib.io, this meetup is all about honest conversations and useful connections. Come share your experiences, challenges, and wins, and leave with new perspectives and a few more founders in your corner. 🍽️ Why a $5 ticket? Free events tend to get a lot of no-shows. A small $5 ticket helps make sure everyone who signs up actually comes. Every dollar goes toward shared food for the table, so it all comes back to you. ⚠️ This event and community is \"pitch-free\", please join to talk about your SaaS project and do not promote services to entrepreneurs. ⚠️",
+   "url": "https://luma.com/gb8w69wo",
+   "source": "luma-tech",
+   "first_seen": "2026-12-28T16:40-07:00",
+   "summary": "Join us at Microconf Vancouver #5 for an evening dedicated to (mostly) bootstrapped B2B SaaS founders! Whether you're at the helm of a compa…"
+  },
+  {
    "id": "2cc376270d12",
    "title": "Vancouver AI Workshop: Put AI to Work in Your Business",
    "start": "2027-01-20T18:00-07:00",
@@ -4376,6 +4391,21 @@ window.EVENTS_DATA = {
    "source": "luma-tech",
    "first_seen": "2026-11-30T21:29-07:00",
    "summary": "I got some good news and bad news. The good news: there's dozens of incredible BC Tech Ecosystem Leaders. The bad news: they're hiding away …"
+  },
+  {
+   "id": "eeb4521c8f23",
+   "title": "Vancouver AI Community Meetup: 01/27",
+   "start": "2027-01-27T18:00-07:00",
+   "end": "2027-01-27T22:00-07:00",
+   "venue": "H.R. MacMillan Space Centre, 1100 Chestnut St, Vancouver, BC V6J 3J9, Canada",
+   "city": "Vancouver, BC",
+   "price_text": "$40 cad",
+   "is_free": false,
+   "description": "On Wednesday, January 27, 2027, Vancouver AI is back at the H.R. MacMillan Space Centre. This month's speakers and theme will be announced here. The Flow Date: Wednesday, January 27, 2027 Time: 6:00 PM to 10:00 PM, Vancouver time Venue: H.R. MacMillan Space Centre, 1100 Chestnut St, Vancouver, BC V6J 3J9 Getting there: the #2 and #32 buses stop a 5-minute walk away, and the False Creek Ferry drops off at Vanier Park. Pay parking is in Lot 60 (EasyPark, by app or kiosk). It's a 10-minute walk from Granville Island. 6:00 PM, doors: open networking. Find the people you came for, and a few you didn't. 7:00 PM, program: community announcements and presentations. Questions and the open floor after. Until 10:00 PM: more networking and productive arguing about the future. Photos and video: the night is photographed and recorded for the community archive. If you'd rather stay out of frame, tell a volunteer at the door. Questions or access needs: kk@bc-ai.ca More of the program will be posted as it's confirmed. Come late. Leave early. Nobody keeps score. Kris Krüg & the Vancouver AI Community About Vancouver AI Vancouver AI is the monthly room where builders, artists, researchers, educators, founders, and curious neighbours trade demos, tools, and hard questions. Bring something you are working on and meet the people exploring alongside you. We run monthly gatherings where builders, researchers, artists, educators, founders, and students trade demos, tools, ethics, and hard questions. No outside agenda. Just a self-organizing community that gives a damn about where this revolution goes and who gets to steer. Code of Care Be kind. Be curious. This is a harassment-free, consent-first room. Credit people. Share code, notes, photos, and ideas with attribution. Ask before filming or recording any person, conversation, or screen. Make space. Help new people into the conversation and leave room for perspectives that do not sound like yours. Get Involved The meetup gets better when the community brings the sparks. We are always looking for volunteers, speakers, sponsors, demos, photographers, and people who know how to make a room feel alive. Bring a demo, join BC + AI, or show up with an idea and find the people who can help you move it. About BC + AI Part solarpunk R&D lab, part community potluck. BC + AI brings curious humans together to make things, ask hard questions, and have a say in where this technology takes us. We’re a member-driven nonprofit building public-interest infrastructure for AI in British Columbia. A commons where meetups turn into working groups, prototypes turn into shared tools, and community values turn into governance. Vancouver AI was the first room. The work keeps growing through the people who show up and give a damn. Multi-modal, multi-cultural, future-facing, and radically local. Meet BC + AI Plug into the bigger organism Bring the half-working thing. Somebody here might know what to do with it. Membership helps keep this whole strange, useful organism alive. Bring a stuck project to Office Hours, find collaborators through the directory, or help start the working group you wish existed. Keep making things together between meetups. Your dues help sustain the rooms, the connections, and the knowledge we put back into public. Join BC + AI. Help build what happens next. Other upcoming BC + AI events See the full BC + AI calendar More ways to take part Find your community: Regional chapters and focused rooms across British Columbia. Learn through a program: Responsible AI, animation, creative workflows, and local AI. Explore what we make public: Guides, tools, reading trails, and shared knowledge. Watch the recordings: Talks, demos, panels, and community work. Stay in the loop Get field notes, upcoming gatherings, program calls, and useful work from across the ecosystem. Subscribe to the BC + AI newsletter",
+   "url": "https://luma.com/vanai-2027-01",
+   "source": "luma-ai",
+   "first_seen": "2026-12-28T16:40-07:00",
+   "summary": "On Wednesday, January 27, 2027, Vancouver AI is back at the H.R. MacMillan Space Centre. This month's speakers and theme will be announced h…"
   },
   {
    "id": "e58d9fa41d58",
