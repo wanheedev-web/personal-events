@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "generated_at": "2026-12-29T14:07-07:00",
+ "generated_at": "2026-12-30T16:26-07:00",
  "sources": [
   {
    "id": "luma-tech",
@@ -8,7 +8,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/tech",
    "enabled": true,
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "luma-ai",
@@ -17,7 +17,7 @@ window.EVENTS_DATA = {
    "url": "https://luma.com/ai",
    "enabled": true,
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "productbc",
@@ -39,9 +39,7 @@ window.EVENTS_DATA = {
   }
  ],
  "telegram": {
-  "state": "error",
-  "code": "unreachable",
-  "reason": "텔레그램에 접속하지 못했어요"
+  "state": "ok"
  },
  "events": [
   {
@@ -3495,6 +3493,21 @@ window.EVENTS_DATA = {
    "summary": "7 DJs - ISH • ASPEN KING • AUDACITY • AZPECT • JLK • BEAR TIK • ALCHMY"
   },
   {
+   "id": "1d8689ff2c45",
+   "title": "The $1M Playbook: Lessons from an IPO Exit",
+   "start": "2026-12-31T14:00-07:00",
+   "end": "2026-12-31T17:00-07:00",
+   "venue": "Young Guns | Vancouver, 3989 Henning Dr #109, Burnaby, BC V5C 6P8, Canada",
+   "city": "Burnaby, BC",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "The $1M Playbook Lessons from an IPO Exit Why can I keep building products that hit $30K+ MRR — and why can’t you? I’ve exited a company through an IPO and built multiple products generating over $30,000 in monthly recurring revenue. In this session, I’ll share my playbook. Product — What makes people willing to pay? Marketing — How do I consistently acquire customers? Monetization — How do I build recurring revenue? I’ll reveal the decisions, strategies, and small details that make the difference. What’s stopping you from building your next $30K MRR product? Let's find out. 📅 December 31, 2026 🕑 2–5 PM PT",
+   "url": "https://luma.com/9cf4ks7n",
+   "source": "luma-tech",
+   "first_seen": "2026-12-30T16:26-07:00",
+   "summary": "The $1M Playbook Lessons from an IPO Exit Why can I keep building products that hit $30K+ MRR — and why can’t you? I’ve exited a company thr…"
+  },
+  {
    "id": "31e9336971e3",
    "title": "Developer Meetup - Coding and Networking day",
    "start": "2027-01-03T10:30-07:00",
@@ -4170,6 +4183,21 @@ window.EVENTS_DATA = {
    "summary": "THE ULTIMATE NETWORKING EVENT FOR E-COMMERCE BUSINESS OWNERS (DTC, SHOPIFY, AMAZON FBA, ETSY, ETC.)"
   },
   {
+   "id": "2fda37e8b154",
+   "title": "Agent Builders Breakfast - Founders & Builders in Vancouver",
+   "start": "2027-01-14T08:00-07:00",
+   "end": "2027-01-14T09:30-07:00",
+   "venue": "Vancouver, British Columbia",
+   "city": "Vancouver, British Columbia",
+   "price_text": "Free",
+   "is_free": true,
+   "description": "Agent Builders Breakfast - Founders & Builders in Vancouver! Agent Builders Breakfast is returning after a summer break! Kick off your morning with conversations and impromptu demos with others navigating the chaos of building AI agents in tech companies. Join our network of experienced founders, product managers, and engineering leaders for Agent Builders Breakfast. A new regular casual, social gathering for people actively building AI agents inside of tools like Claude Code, Cursor, OpenClaw. Bring your latest skill to share for others to use. No agenda. No pitches. Just good conversation with people deep in the same work you are. What to expect: Breakfast and coffee at a private venue in downtown, provided by Valet.dev. Hosted by Jamu Kakar (Former Chime, Stripe, and Heroku Staff Engineer)",
+   "url": "https://luma.com/59m1ykf1",
+   "source": "luma-ai",
+   "first_seen": "2026-12-30T16:26-07:00",
+   "summary": "Agent Builders Breakfast - Founders & Builders in Vancouver! Agent Builders Breakfast is returning after a summer break! Kick off your morni…"
+  },
+  {
    "id": "d9470fb081dc",
    "title": "VanCitySec",
    "start": "2027-01-14T17:30-07:00",
@@ -4193,7 +4221,7 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "$28 cad",
    "is_free": false,
-   "description": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where local tech companies will share what they’re building, how they hire, and any confirmed openings. This exclusive networking event brings together hiring managers, recruiters, and founders from Vancouver's vibrant tech ecosystem. Unlike traditional job fairs, this event offers a more intimate and conversational atmosphere where meaningful connections can be made. Event Highlights Company Spotlights: Selected companies will present brief overviews of their mission, products, workplace culture, and any confirmed openings Networking Sessions: Connect directly with hiring decision-makers in a relaxed environment Q&A Opportunities: Get your questions answered about potential employers, team dynamics, and any specific roles they share Who Should Attend This event is perfect for software developers, data scientists, UX/UI designers, product managers, DevOps, Business Analyst, Sales, Marketing, Customer Success, and other tech professionals who are: Actively seeking new career opportunities Interested in learning about Vancouver's growing tech companies Looking to expand their professional network within the local tech community Event Details Thursday, January 14, 2027, 5:30–8:30 p.m. Vancouver time Convergence, Suite 1500, 777 Hornby Street, Vancouver, BC 5:30–6:00 p.m. Arrival and networking 6:00–6:15 p.m. Welcome and introductions 6:15–8:00 p.m. Company conversations, spotlights and Q&A 8:00–8:30 p.m. Networking Speakers Shiner Yang Director of Product Management, Mastercard Identity Amer Abu-Khajil Senior Product Manager – Tech, Amazon Additional speakers and participating companies will be announced as they’re confirmed. Book your ticket See the ticket options for availability. About Careerin Tech Society Careerin Tech Society is a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talent. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you’re interested in sponsoring or volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
+   "description": "Are you a tech professional seeking new opportunities? Join us for the Vancouver Tech Community: Connect with Tech Companies event, where local tech companies will share what they’re building, how they hire, and any confirmed openings. This exclusive networking event brings together hiring managers, recruiters, and founders from Vancouver's vibrant tech ecosystem. Unlike traditional job fairs, this event offers a more intimate and conversational atmosphere where meaningful connections can be made. Event Highlights Company Spotlights: Selected companies will present brief overviews of their mission, products, workplace culture, and any confirmed openings Networking Sessions: Connect directly with hiring decision-makers in a relaxed environment Q&A Opportunities: Get your questions answered about potential employers, team dynamics, and any specific roles they share Who Should Attend This event is perfect for software developers, data scientists, UX/UI designers, product managers, DevOps, Business Analyst, Sales, Marketing, Customer Success, and other tech professionals who are: Actively seeking new career opportunities Interested in learning about Vancouver's growing tech companies Looking to expand their professional network within the local tech community Event Details Thursday, January 14, 2027, 5:30–8:30 p.m. Vancouver time Convergence, Suite 1500, 777 Hornby Street, Vancouver, BC 5:30–6:00 p.m. Arrival and networking 6:00–6:15 p.m. Welcome and introductions 6:15–6:25 p.m. Recruiter and recruitment agency introductions 6:25–8:00 p.m. Company conversations, spotlights and Q&A 8:00–8:30 p.m. Networking Speakers Shiner Yang Director of Product Management, Mastercard Identity Amer Abu-Khajil Senior Product Manager – Tech, Amazon Additional speakers and participating companies will be announced as they’re confirmed. Book your ticket See the ticket options for availability. Employers & recruiters Meet local tech talent and build your hiring pipeline. Approved in-house recruiter and recruitment agency passes include a one-minute introduction to the audience to share your hiring opportunities or recruitment specializations. Employer Spotlight participants have a dedicated company presentation and Q&A, coordinated with our team. The regular attendee ticket does not include a professional introduction or company spotlight. Explore employer and recruiter participation. About Careerin Tech Society Careerin Tech Society is a nonprofit organization whose mission is to inspire, develop, and support innovators, entrepreneurs, and tech talent. We aim to connect people in the tech sector and build up the tech ecosystem in the Greater Vancouver area. Our events include Techstars Startup Weekend Vancouver, Vancouver Founders Huddle, and Vancouver Tech Community, among others. If you’re interested in sponsoring or volunteering, please email kenneth.ip@careerin.org Subscribe to our event calendar to get updates when we have new events or programs available. https://lu.ma/careerintechevents",
    "url": "https://luma.com/VancouverTech2027Jan14",
    "source": "luma-tech",
    "first_seen": "2026-12-21T14:57-07:00",
@@ -4206,8 +4234,8 @@ window.EVENTS_DATA = {
    "end": "2027-01-14T19:00-07:00",
    "venue": "AetherHaus, 1768 Davie St, Vancouver, BC V6G 1W2, Canada",
    "city": "Vancouver, BC",
-   "price_text": "$40 cad",
-   "is_free": false,
+   "price_text": "Free",
+   "is_free": true,
    "description": "As Vancouver settles into its darker, rainier months and the world continues moving at the speed of AI, we're bringing together technology, wellness and human connection for an evening designed to recharge both mind and body. Join us at AetherHaus, Vancouver's European-inspired sauna and cold plunge studio, for an intimate, women-only evening of inspiring conversations, meaningful connections and well-deserved self-care. The Future of Women's Health We'll kick off the evening with Bal Uppal, CEO of ADITI, who will take us into the fascinating world of AI-powered digital twins and explore how emerging technologies could transform the way we understand our bodies. From genetic blueprints and personal health histories to gut health, nutrient bioavailability, menopause and fertility, discover how AI is opening up possibilities for more personalised, proactive and empowered healthcare for women. Switch Off, Unwind & Recharge It's then time to step away from technology and immerse yourself in a curated wellness experience, including: Guided sauna rituals Gua sha lymphatic drainage Rejuvenating face masks Invigorating cold plunges Meaningful connections with like-minded women To round off the evening, our wonderful sponsor, Body Energy Club, will be providing delicious, nourishing smoothies to help you refuel and refresh after your wellness session. Event Details 📅 Thursday 14th January 2027 🕕 5:30–7:00 PM 📍 AetherHaus, 1768 Davie St, Vancouver 🎟️ Exclusive women-only experience, limited to 33 guests An evening for women to prioritise themselves, connect with one another and start the new year feeling refreshed, inspired and empowered. Come as you are. Leave recharged. ✨",
    "url": "https://luma.com/dhjt5yf5",
    "source": "luma-ai",
@@ -4253,11 +4281,11 @@ window.EVENTS_DATA = {
    "city": "Vancouver, BC",
    "price_text": "Free",
    "is_free": true,
-   "description": "A.I. Regulation Letter Writing Party! Guest Speaker: UBC Professor Alan Mackworth, A.I. expert and proponent of regulation. Your voice matters, let's take action together!! AI technology is advancing at an unprecedented pace, and governments need to act now to ensure it is safe and stays within human control. Join us for a community letter-writing party to call on our elected representatives to take meaningful action on AI safety and regulation! We are excited to have guest speaker UBC Professor Emeritus Alan Mackworth join us to educate us on the importance of A.I. regulation in Canada and he will be answering questions from the attendees. Everyone is welcome and absolutely no experience needed! We'll provide: Pens, paper, and letter-writing templates (if you prefer to send an email that is great too!) Information about AI safety and why regulation matters Friendly guidance and support to help you write your letter A chance to connect with like-minded people in your community Whether you're deeply concerned about AI or just beginning to learn about it, this is a space to come together, ask questions, and make your voice heard. Every day it seems like we're bombarded by more bad news from the AI space. Contrary to what a handful of tech bros would have us believe, none of the dystopian scenarios they're outlining are an inevitability. We don't have to accept the frightening future they are guiding us towards. We are citizens, we have agency, and together we are powerful! Hosted by Families for Safe AI, a local Vancouver grassroots group started by a couple of concerned moms. We work in partnership with Pause AI Canada, part of an international citizens group calling for a pause on AI development until safeguards are in place. Bring your family (chosen family too!), bring a friend (or several please!), or just bring yourself. We can't wait to meet you! Our goal is to send 500 letters to policy makers - help us make it happen! IG: @familiesforsafeai Want to get in touch? Email familiesforsafeai@proton.me www.familiesforsafeai.com www.pauseai.ca",
+   "description": "A.I. Regulation Letter Writing Party! Guest Speaker: UBC Emeritus Professor Alan Mackworth, A.I. expert and proponent of regulation. Your voice matters, let's take action together!! AI technology is advancing at an unprecedented pace, and governments need to act now to ensure it is safe and stays within human control. Join us for a community letter-writing party to call on our elected representatives to take meaningful action on AI safety and regulation! We are excited to have guest speaker UBC Emeritus Professor Emeritus Alan Mackworth join us to educate us on the importance of A.I. regulation in Canada and he will be answering questions from the attendees. Everyone is welcome and absolutely no experience needed! We'll provide: Pens, paper, and letter-writing templates (if you prefer to send an email that is great too!) Information about AI safety and why regulation matters Friendly guidance and support to help you write your letter A chance to connect with like-minded people in your community Whether you're deeply concerned about AI or just beginning to learn about it, this is a space to come together, ask questions, and make your voice heard. Every day it seems like we're bombarded by more bad news from the AI space. Contrary to what a handful of tech bros would have us believe, none of the dystopian scenarios they're outlining are an inevitability. We don't have to accept the frightening future they are guiding us towards. We are citizens, we have agency, and together we are powerful! Hosted by Families for Safe AI, a local Vancouver grassroots group started by a couple of concerned moms. We work in partnership with Pause AI Canada, part of an international citizens group calling for a pause on AI development until safeguards are in place. Bring your family (chosen family too!), bring a friend (or several please!), or just bring yourself. We can't wait to meet you! Our goal is to send 500 letters to policy makers - help us make it happen! IG: @familiesforsafeai Want to get in touch? Email familiesforsafeai@proton.me www.familiesforsafeai.com www.pauseai.ca",
    "url": "https://luma.com/isgbn6c9",
    "source": "luma-ai",
    "first_seen": "2026-12-24T12:48-07:00",
-   "summary": "A.I. Regulation Letter Writing Party! Guest Speaker: UBC Professor Alan Mackworth, A.I. expert and proponent of regulation. Your voice matte…"
+   "summary": "A.I. Regulation Letter Writing Party! Guest Speaker: UBC Emeritus Professor Alan Mackworth, A.I. expert and proponent of regulation. Your vo…"
   },
   {
    "id": "1e4b5a164bdb",
